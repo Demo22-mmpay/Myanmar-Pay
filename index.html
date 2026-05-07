@@ -22,51 +22,35 @@
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Syne',sans-serif;color:var(--text)}
 .app{height:100vh;height:100dvh;display:flex;flex-direction:column;max-width:430px;margin:0 auto;position:relative;overflow:hidden}
-
-/* LANG SWITCHER */
 .lang-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 16px 4px;flex-shrink:0;background:var(--bg)}
 .lang-title{font-size:18px;font-weight:700;color:var(--text);letter-spacing:-0.3px}
 .lang-title span{color:var(--accent)}
 .lang-pills{display:flex;gap:4px}
-.lang-pill{padding:5px 11px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;border:1px solid var(--border);color:var(--text3);background:transparent;transition:all .15s;letter-spacing:0.3px}
+.lang-pill{padding:5px 11px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;border:1px solid var(--border);color:var(--text3);background:transparent;transition:all .15s}
 .lang-pill.active{background:var(--accent);color:#0A1628;border-color:var(--accent)}
-
-/* RATE TICKER */
 .ticker{background:var(--bg2);border-bottom:1px solid var(--border);padding:8px 16px;display:flex;align-items:center;gap:8px;flex-shrink:0;overflow:hidden}
 .ticker-label{font-size:10px;color:var(--text3);white-space:nowrap;font-weight:600;letter-spacing:0.5px}
 .ticker-scroll{display:flex;gap:20px;animation:tickerMove 20s linear infinite;white-space:nowrap}
 @keyframes tickerMove{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .ticker-item{font-size:11px;font-family:'DM Mono',monospace;display:flex;gap:6px;align-items:center}
-.t-name{color:var(--text3)}
-.t-rate{color:var(--accent);font-weight:500}
-.t-up{color:var(--accent);font-size:10px}
-.t-down{color:var(--red);font-size:10px}
+.t-name{color:var(--text3)}.t-rate{color:var(--accent);font-weight:500}
+.t-up{color:var(--accent);font-size:10px}.t-down{color:var(--red);font-size:10px}
 .live-dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2s infinite;flex-shrink:0}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
-
-/* SCROLL & PAGES */
 .scroll{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .scroll::-webkit-scrollbar{display:none}
 .page{display:none;padding:12px 14px 90px;animation:fadeUp .22s ease}
 .page.active{display:block}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-
-/* BOTTOM NAV */
 .nav{height:68px;background:var(--bg2);border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-around;flex-shrink:0;padding-bottom:env(safe-area-inset-bottom,0)}
 .nav-item{display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;padding:6px 12px;border-radius:12px;transition:all .2s;min-width:52px}
-.nav-item.active .nav-icon{color:var(--accent)}
-.nav-item.active .nav-label{color:var(--accent)}
+.nav-item.active .nav-icon{color:var(--accent)}.nav-item.active .nav-label{color:var(--accent)}
 .nav-icon{font-size:20px;color:var(--text3);transition:color .2s}
 .nav-label{font-size:9px;color:var(--text3);font-weight:600;transition:color .2s;letter-spacing:0.3px}
-
-/* CARDS */
 .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin-bottom:10px}
 .card-sm{background:var(--card2);border-radius:var(--radius-sm);padding:11px}
-
-/* SECTION TITLE */
 .sec{font-size:11px;font-weight:700;color:var(--text3);letter-spacing:0.8px;margin:14px 0 8px;display:flex;justify-content:space-between;align-items:center}
 .sec-more{font-size:11px;color:var(--accent);cursor:pointer;font-weight:500;letter-spacing:0}
-
 /* HOME */
 .hero{background:linear-gradient(135deg,#0D3D6E 0%,#071E38 60%);border:1px solid rgba(0,212,170,0.18);border-radius:20px;padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
 .hero::after{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(0,212,170,0.12) 0%,transparent 70%);pointer-events:none}
@@ -76,44 +60,34 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Syne',sa
 .hero-rate-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(0,212,170,0.1);border:1px solid rgba(0,212,170,0.2);border-radius:20px;padding:5px 12px}
 .hero-rate-val{font-size:12px;color:var(--accent);font-weight:600;font-family:'DM Mono',monospace}
 .hero-rate-src{font-size:10px;color:var(--text3)}
-
 .quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:12px}
 .qb{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;transition:all .15s}
 .qb:active{transform:scale(0.94)}
 .qb-icon{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px}
-.qb-label{font-size:9px;color:var(--text2);text-align:center;line-height:1.3;font-weight:600;letter-spacing:0.2px}
-
+.qb-label{font-size:9px;color:var(--text2);text-align:center;line-height:1.3;font-weight:600}
 .rate-row{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--border)}
 .rate-row:last-child{border-bottom:none}
 .rl{display:flex;align-items:center;gap:9px}
-.rlogo{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:white;font-family:'DM Mono',monospace;flex-shrink:0;letter-spacing:-0.5px}
-.rname{font-size:13px;font-weight:600;color:var(--text)}
-.rfee{font-size:10px;color:var(--text3);margin-top:1px}
+.rlogo{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:white;font-family:'DM Mono',monospace;flex-shrink:0}
+.rname{font-size:13px;font-weight:600;color:var(--text)}.rfee{font-size:10px;color:var(--text3);margin-top:1px}
 .rval{font-size:17px;font-weight:700;color:var(--text);font-family:'DM Mono',monospace;text-align:right}
-.rbadge{font-size:9px;padding:2px 7px;border-radius:8px;margin-top:3px;display:block;font-weight:700;text-align:center;letter-spacing:0.3px}
-.b-best{background:rgba(0,212,170,0.15);color:var(--accent)}
-.b-mid{background:rgba(240,180,41,0.15);color:var(--gold)}
-.b-high{background:rgba(255,107,107,0.15);color:var(--red)}
-
+.rbadge{font-size:9px;padding:2px 7px;border-radius:8px;margin-top:3px;display:block;font-weight:700;text-align:center}
+.b-best{background:rgba(0,212,170,0.15);color:var(--accent)}.b-mid{background:rgba(240,180,41,0.15);color:var(--gold)}.b-high{background:rgba(255,107,107,0.15);color:var(--red)}
 .alert-strip{background:rgba(240,180,41,0.08);border:1px solid rgba(240,180,41,0.18);border-radius:11px;padding:11px 13px;margin-bottom:12px;display:flex;align-items:flex-start;gap:10px}
 .alert-strip .ai{font-size:18px;flex-shrink:0;margin-top:1px}
 .alert-strip .at{font-size:12px;color:var(--text2);line-height:1.5}
 .alert-strip .at strong{color:var(--gold);display:block;margin-bottom:2px}
-
 /* COMPARE */
 .amt-wrap{background:var(--card);border:1px solid rgba(0,212,170,0.25);border-radius:var(--radius);padding:14px;margin-bottom:12px}
 .amt-lbl{font-size:10px;color:var(--accent);font-weight:700;letter-spacing:0.6px;margin-bottom:6px}
 .amt-input{font-size:34px;font-weight:700;color:var(--text);font-family:'DM Mono',monospace;background:transparent;border:none;outline:none;width:100%;letter-spacing:-1px}
 .amt-input::placeholder{color:var(--text3)}
 .amt-sub{font-size:11px;color:var(--text3);margin-top:4px}
-
 .savings-bar{background:rgba(0,212,170,0.07);border:1px solid rgba(0,212,170,0.14);border-radius:10px;padding:9px 13px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
-.sb-text{font-size:11px;color:var(--text2)}
-.sb-amt{font-size:17px;font-weight:700;color:var(--accent);font-family:'DM Mono',monospace}
-
+.sb-text{font-size:11px;color:var(--text2)}.sb-amt{font-size:17px;font-weight:700;color:var(--accent);font-family:'DM Mono',monospace}
 .cmp-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin-bottom:9px;cursor:pointer;transition:border-color .2s;position:relative;overflow:hidden}
 .cmp-item.best{border-color:rgba(0,212,170,0.3);background:linear-gradient(135deg,rgba(0,212,170,0.05),var(--card))}
-.cmp-badge{position:absolute;top:0;right:0;background:var(--accent);color:#0A1628;font-size:9px;font-weight:800;padding:4px 10px;border-radius:0 16px 0 9px;letter-spacing:0.5px}
+.cmp-badge{position:absolute;top:0;right:0;background:var(--accent);color:#0A1628;font-size:9px;font-weight:800;padding:4px 10px;border-radius:0 16px 0 9px}
 .cmp-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
 .cmp-logo{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:white;font-family:'DM Mono',monospace;flex-shrink:0}
 .cmp-name{font-size:14px;font-weight:700;color:var(--text)}
@@ -121,23 +95,19 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Syne',sa
 .cmp-mmk{font-size:10px;color:var(--text3);text-align:right}
 .cmp-meta{display:flex;gap:10px;flex-wrap:wrap}
 .cm{font-size:10px;color:var(--text3);display:flex;align-items:center;gap:3px}
-
 /* GUIDE */
 .cat-scroll{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;scrollbar-width:none}
 .cat-scroll::-webkit-scrollbar{display:none}
-.cat-pill{flex-shrink:0;padding:6px 13px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;border:1px solid var(--border);color:var(--text3);background:var(--card);transition:all .15s;letter-spacing:0.2px}
+.cat-pill{flex-shrink:0;padding:6px 13px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;border:1px solid var(--border);color:var(--text3);background:var(--card);transition:all .15s}
 .cat-pill.active{background:var(--accent);color:#0A1628;border-color:var(--accent)}
-
 .guide-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:13px;margin-bottom:8px;cursor:pointer;display:flex;align-items:center;gap:12px;transition:border-color .15s}
 .guide-item:active{border-color:var(--accent)}
 .g-emoji{font-size:26px;width:48px;height:48px;background:var(--card2);border-radius:11px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.g-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:2px;font-family:'Noto Sans Myanmar',sans-serif}
+.g-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:2px}
 .g-sub{font-size:10px;color:var(--text3);margin-bottom:5px}
-.g-tag{font-size:9px;padding:2px 8px;border-radius:7px;background:rgba(0,212,170,0.1);color:var(--accent);font-weight:700;display:inline-block;letter-spacing:0.3px}
+.g-tag{font-size:9px;padding:2px 8px;border-radius:7px;background:rgba(0,212,170,0.1);color:var(--accent);font-weight:700;display:inline-block}
 .g-time{font-size:10px;color:var(--text3);display:inline;margin-left:6px}
 .g-arrow{margin-left:auto;color:var(--text3);font-size:18px;flex-shrink:0}
-
-/* Guide detail */
 .gdetail{display:none;padding:12px 14px 90px;animation:fadeUp .2s ease}
 .gdetail.open{display:block}
 .gback{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--accent);cursor:pointer;margin-bottom:14px;padding:6px 0;font-weight:600}
@@ -147,58 +117,38 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Syne',sa
 .gsnum{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#0A1628;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
 .gstitle{font-size:12px;font-weight:700;color:var(--text);margin-bottom:3px}
 .gsdesc{font-size:11px;color:var(--text2);line-height:1.6}
+.gsdesc-my{font-size:11px;color:var(--text3);line-height:1.6;margin-top:4px;font-family:'Noto Sans Myanmar',sans-serif}
 .gtip{background:rgba(240,180,41,0.07);border:1px solid rgba(240,180,41,0.18);border-radius:var(--radius-sm);padding:11px;margin-top:14px;display:flex;gap:9px}
 .gtip-icon{font-size:16px;flex-shrink:0}
 .gtip-text{font-size:11px;color:var(--text2);line-height:1.5}
-
+.greq-item{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--border);font-size:12px;color:var(--text2)}
+.greq-item:last-child{border-bottom:none}
+.greq-my{font-size:11px;color:var(--text3);font-family:'Noto Sans Myanmar',sans-serif;margin-top:2px}
 /* BUDGET */
 .bdg-hero{background:linear-gradient(135deg,#1A2B4A,#0F1E38);border:1px solid var(--border);border-radius:20px;padding:18px;margin-bottom:12px}
 .bdg-lbl{font-size:10px;color:var(--text3);font-weight:700;letter-spacing:0.6px;margin-bottom:3px}
-.bdg-total{font-size:38px;font-weight:700;color:var(--text);font-family:'DM Mono',monospace;letter-spacing:-1px;margin-bottom:2px}
+.bdg-total{font-size:38px;font-weight:700;color:var(--text);font-family:'DM Mono',monospace;letter-spacing:-1px;margin-bottom:2px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.bdg-edit-icon{font-size:14px;color:var(--accent)}
 .bdg-sub{font-size:11px;color:var(--text3)}
 .bdg-bar-row{display:flex;justify-content:space-between;font-size:10px;color:var(--text3);margin:12px 0 4px}
 .bdg-bar{height:5px;background:rgba(255,255,255,0.07);border-radius:3px;overflow:hidden}
-.bdg-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:3px;transition:width .7s ease}
+.bdg-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:3px;transition:width .3s}
 .bcat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-.bcat{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px}
+.bcat{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px;cursor:pointer}
 .bcat-icon{font-size:20px;margin-bottom:7px}
 .bcat-name{font-size:10px;color:var(--text3);font-weight:600;letter-spacing:0.3px;margin-bottom:3px}
 .bcat-amt{font-size:17px;font-weight:700;color:var(--text);font-family:'DM Mono',monospace}
 .bcat-bar{height:3px;background:rgba(255,255,255,0.07);border-radius:2px;margin-top:8px;overflow:hidden}
-.bcat-fill{height:100%;border-radius:2px;transition:width .7s ease}
+.bcat-fill{height:100%;border-radius:2px;transition:width .3s}
+.add-tx-btn{width:100%;padding:12px;background:rgba(0,212,170,0.1);border:1px dashed rgba(0,212,170,0.3);border-radius:var(--radius-sm);color:var(--accent);font-size:13px;font-weight:600;cursor:pointer;margin-bottom:10px;text-align:center}
 .tx-item{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--border)}
 .tx-item:last-child{border-bottom:none}
 .tx-icon{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
 .tx-name{font-size:13px;font-weight:600;color:var(--text)}
 .tx-date{font-size:10px;color:var(--text3);margin-top:1px}
 .tx-amt{margin-left:auto;font-size:13px;font-weight:700;font-family:'DM Mono',monospace}
-.tx-out{color:var(--red)}
-.tx-in{color:var(--accent)}
-
-/* COMMUNITY */
-.ctabs{display:flex;gap:5px;margin-bottom:12px}
-.ctab{flex:1;padding:8px;text-align:center;border-radius:var(--radius-sm);font-size:11px;font-weight:700;cursor:pointer;border:1px solid var(--border);color:var(--text3);background:var(--card);transition:all .15s;letter-spacing:0.3px}
-.ctab.active{background:var(--accent);color:#0A1628;border-color:var(--accent)}
-.comm-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:13px;margin-bottom:9px}
-.comm-hdr{display:flex;align-items:center;gap:9px;margin-bottom:9px}
-.comm-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:white;flex-shrink:0}
-.comm-user{font-size:12px;font-weight:700;color:var(--text)}
-.comm-time{font-size:10px;color:var(--text3)}
-.comm-cat-badge{margin-left:auto;font-size:9px;padding:3px 8px;border-radius:7px;font-weight:700;letter-spacing:0.3px}
-.comm-body{font-size:13px;color:var(--text2);line-height:1.6;margin-bottom:9px;font-family:'Noto Sans Myanmar',sans-serif}
-.comm-foot{display:flex;gap:14px}
-.comm-act{font-size:11px;color:var(--text3);display:flex;align-items:center;gap:4px;cursor:pointer;font-weight:600}
-.place-item{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--border);cursor:pointer}
-.place-item:last-child{border-bottom:none}
-.place-icon{width:42px;height:42px;border-radius:11px;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
-.place-name{font-size:13px;font-weight:700;color:var(--text)}
-.place-type{font-size:10px;color:var(--text3);margin-top:1px}
-.place-dist{margin-left:auto;font-size:12px;color:var(--accent);font-family:'DM Mono',monospace;font-weight:600}
-.map-ph{background:var(--card2);border-radius:var(--radius);height:160px;margin-bottom:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
-.map-ph span{font-size:36px}
-.map-ph p{font-size:12px;color:var(--text3)}
-
-/* RATE UPDATE MODAL */
+.tx-out{color:var(--red)}.tx-in{color:var(--accent)}
+/* MODALS */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:100;display:none;align-items:flex-end;justify-content:center}
 .modal-overlay.open{display:flex}
 .modal{background:var(--bg2);border:1px solid var(--border);border-radius:24px 24px 0 0;padding:20px 16px 32px;width:100%;max-width:430px;animation:slideUp .25s ease}
@@ -211,764 +161,590 @@ html,body{height:100%;overflow:hidden;background:var(--bg);font-family:'Syne',sa
 .ri-name{font-size:13px;font-weight:600;color:var(--text);flex:1}
 .ri-input{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:15px;font-family:'DM Mono',monospace;color:var(--text);width:90px;text-align:right;outline:none;font-weight:600}
 .ri-input:focus{border-color:rgba(0,212,170,0.4)}
-.save-btn{width:100%;padding:14px;background:var(--accent);color:#0A1628;border:none;border-radius:12px;font-size:14px;font-weight:800;cursor:pointer;margin-top:8px;letter-spacing:0.3px;transition:opacity .15s}
+.modal-input{width:100%;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:15px;color:var(--text);outline:none;margin-bottom:10px;font-family:'Syne',sans-serif}
+.modal-input:focus{border-color:rgba(0,212,170,0.4)}
+.modal-row{display:flex;gap:8px;margin-bottom:10px}
+.modal-select{flex:1;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:11px 12px;font-size:13px;color:var(--text);outline:none}
+.save-btn{width:100%;padding:14px;background:var(--accent);color:#0A1628;border:none;border-radius:12px;font-size:14px;font-weight:800;cursor:pointer;margin-top:8px;transition:opacity .15s}
 .save-btn:active{opacity:0.85}
 .cancel-btn{width:100%;padding:10px;background:transparent;color:var(--text3);border:none;font-size:13px;cursor:pointer;margin-top:4px;font-weight:600}
+.name-input-wrap{background:var(--card2);border-radius:var(--radius-sm);padding:10px 12px;margin-bottom:12px}
+.name-input{background:transparent;border:none;outline:none;font-size:16px;font-weight:600;color:var(--text);width:100%;font-family:'Syne',sans-serif}
 </style>
 </head>
 <body>
 <div class="app">
-
-  <!-- LANG + TITLE BAR -->
-  <div class="lang-bar">
-    <div class="lang-title">မြန်မာ<span>Pay</span></div>
-    <div class="lang-pills">
-      <button class="lang-pill" onclick="setLang('my')">မြန်မာ</button>
-      <button class="lang-pill active" onclick="setLang('jp')">JP</button>
-      <button class="lang-pill" onclick="setLang('en')">EN</button>
-    </div>
-  </div>
-
-  <!-- LIVE TICKER -->
-  <div class="ticker">
-    <span class="live-dot"></span>
-    <span class="ticker-label" id="tl">ライブ</span>
-    <div style="overflow:hidden;flex:1">
-      <div class="ticker-scroll" id="tickerScroll">
-        <span class="ticker-item"><span class="t-name">SBI</span><span class="t-rate" id="tk1">28.40</span><span class="t-up">▲</span></span>
-        <span class="ticker-item"><span class="t-name">KYODAI</span><span class="t-rate" id="tk2">27.90</span><span class="t-up">▲</span></span>
-        <span class="ticker-item"><span class="t-name">WISE</span><span class="t-rate" id="tk3">27.60</span><span class="t-down">▼</span></span>
-        <span class="ticker-item"><span class="t-name">WU</span><span class="t-rate" id="tk4">26.20</span><span class="t-up">▲</span></span>
-        <span class="ticker-item"><span class="t-name">SBI</span><span class="t-rate">28.40</span><span class="t-up">▲</span></span>
-        <span class="ticker-item"><span class="t-name">KYODAI</span><span class="t-rate">27.90</span><span class="t-up">▲</span></span>
-        <span class="ticker-item"><span class="t-name">WISE</span><span class="t-rate">27.60</span><span class="t-down">▼</span></span>
-        <span class="ticker-item"><span class="t-name">WU</span><span class="t-rate">26.20</span><span class="t-up">▲</span></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- SCROLL AREA -->
-  <div class="scroll" id="mainScroll">
-
-    <!-- HOME -->
-    <div class="page active" id="page-home">
-      <div class="hero">
-        <div class="hero-greeting" id="h-greeting">こんにちは 👋</div>
-        <div class="hero-sub" id="h-sub">今月の送金合計</div>
-        <div class="hero-amount">¥52,000</div>
-        <div class="hero-rate-pill">
-          <span class="live-dot"></span>
-          <span class="hero-rate-val" id="h-rate">読み込み中...</span>
-          <span class="hero-rate-src" id="h-ratesrc">SBI Remit</span>
-        </div>
-      </div>
-
-      <div class="alert-strip">
-        <div class="ai">🔔</div>
-        <div class="at"><strong id="alert-title">レートアラート！</strong><span id="alert-body">今日のMMKレートは先週より 2.3% 上昇。今が送り時かもしれません。</span></div>
-      </div>
-
-      <div class="quick-grid">
-        <div class="qb" onclick="goPage('compare')">
-          <div class="qb-icon" style="background:rgba(0,212,170,0.15)">💱</div>
-          <div class="qb-label" id="q1">送金比較</div>
-        </div>
-        <div class="qb" onclick="goPage('guide')">
-          <div class="qb-icon" style="background:rgba(240,180,41,0.15)">📖</div>
-          <div class="qb-label" id="q2">生活ガイド</div>
-        </div>
-        <div class="qb" onclick="goPage('budget')">
-          <div class="qb-icon" style="background:rgba(138,99,255,0.15)">💰</div>
-          <div class="qb-label" id="q3">予算管理</div>
-        </div>
-        <div class="qb" onclick="goPage('community')">
-          <div class="qb-icon" style="background:rgba(77,159,255,0.15)">👥</div>
-          <div class="qb-label" id="q4">コミュニティ</div>
-        </div>
-      </div>
-
-      <div class="sec"><span id="h-ratesec">ライブレート (JPY→MMK)</span><span class="sec-more" onclick="goPage('compare')" id="h-seebtn">比較する →</span></div>
-      <div class="card">
-        <div class="rate-row">
-          <div class="rl"><div class="rlogo" style="background:#0060A8">SBI</div><div><div class="rname">SBI Remit</div><div class="rfee" id="rf1">手数料 ¥800 · 1日</div></div></div>
-          <div><div class="rval" id="d-r1">28.40</div><span class="rbadge b-best" id="rb1">最安値</span></div>
-        </div>
-        <div class="rate-row">
-          <div class="rl"><div class="rlogo" style="background:#E85D04">KYO</div><div><div class="rname">KYODAI</div><div class="rfee" id="rf2">手数料 ¥700 · 翌日</div></div></div>
-          <div><div class="rval" id="d-r2">27.90</div><span class="rbadge b-mid" id="rb2">普通</span></div>
-        </div>
-        <div class="rate-row">
-          <div class="rl"><div class="rlogo" style="background:#163300">WIS</div><div><div class="rname">Wise</div><div class="rfee" id="rf3">手数料 ¥450 · 2日</div></div></div>
-          <div><div class="rval" id="d-r3">27.60</div><span class="rbadge b-mid" id="rb3">おすすめ</span></div>
-        </div>
-        <div class="rate-row">
-          <div class="rl"><div class="rlogo" style="background:#37517E">WU</div><div><div class="rname">Western Union</div><div class="rfee" id="rf4">手数料 ¥1,500 · 即時</div></div></div>
-          <div><div class="rval" id="d-r4">26.20</div><span class="rbadge b-high" id="rb4">高め</span></div>
-        </div>
-      </div>
-
-      <div class="sec" id="h-updatesec" style="cursor:pointer" onclick="openModal()">
-        <span id="h-updatelbl">📝 レートを手動更新</span>
-        <span style="color:var(--accent);font-size:11px" id="h-updatebtn">更新する →</span>
-      </div>
-    </div>
-
-    <!-- COMPARE -->
-    <div class="page" id="page-compare">
-      <div class="amt-wrap">
-        <div class="amt-lbl" id="c-lbl">送金額 (JPY)</div>
-        <input class="amt-input" type="number" id="amtInput" placeholder="50000" value="50000" oninput="calcRates()">
-        <div class="amt-sub" id="c-sub">¥50,000 を送る場合の受取額 (MMK)</div>
-      </div>
-      <div class="savings-bar">
-        <div class="sb-text" id="c-savelbl">SBI Remitを使うと銀行より節約</div>
-        <div class="sb-amt" id="c-saveamt">+165,000 MMK</div>
-      </div>
-      <div class="sec" id="c-sec">受取金額 比較</div>
-      <div class="cmp-item best" id="ci1">
-        <div class="cmp-badge" id="c-badge">おすすめ</div>
-        <div class="cmp-top">
-          <div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#0060A8">SBI</div><div><div class="cmp-name">SBI Remit</div></div></div>
-          <div><div class="cmp-rcv" id="cr1">1,420,000</div><div class="cmp-mmk">MMK</div></div>
-        </div>
-        <div class="cmp-meta"><div class="cm">⏱ <span id="cm1a">1〜2営業日</span></div><div class="cm">💴 ¥800</div><div class="cm">🏦 CB Bank</div></div>
-      </div>
-      <div class="cmp-item" id="ci2">
-        <div class="cmp-top">
-          <div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#E85D04">KYO</div><div><div class="cmp-name">KYODAI</div></div></div>
-          <div><div class="cmp-rcv" id="cr2" style="color:var(--text2)">1,395,000</div><div class="cmp-mmk">MMK</div></div>
-        </div>
-        <div class="cmp-meta"><div class="cm">⏱ <span id="cm2a">翌日</span></div><div class="cm">💴 ¥700</div><div class="cm">🏧 ゆうちょATM</div></div>
-      </div>
-      <div class="cmp-item" id="ci3">
-        <div class="cmp-top">
-          <div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#163300">WIS</div><div><div class="cmp-name">Wise</div></div></div>
-          <div><div class="cmp-rcv" id="cr3" style="color:var(--text2)">1,380,000</div><div class="cmp-mmk">MMK</div></div>
-        </div>
-        <div class="cmp-meta"><div class="cm">⏱ <span id="cm3a">1〜2日</span></div><div class="cm">💴 ¥450</div><div class="cm">📱 <span id="cm3b">アプリ</span></div></div>
-      </div>
-      <div class="cmp-item" id="ci4">
-        <div class="cmp-top">
-          <div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#37517E">WU</div><div><div class="cmp-name">Western Union</div></div></div>
-          <div><div class="cmp-rcv" id="cr4" style="color:var(--text2)">1,260,000</div><div class="cmp-mmk">MMK</div></div>
-        </div>
-        <div class="cmp-meta"><div class="cm">⏱ <span id="cm4a">即時</span></div><div class="cm">💴 ¥1,500</div><div class="cm">💵 <span id="cm4b">現金受取OK</span></div></div>
-      </div>
-    </div>
-
-    <!-- GUIDE -->
-    <div class="page" id="page-guide">
-      <div class="cat-scroll">
-        <div class="cat-pill active" onclick="filterG(this,'all')" id="gc-all">すべて</div>
-        <div class="cat-pill" onclick="filterG(this,'visa')" id="gc-visa">在留・ビザ</div>
-        <div class="cat-pill" onclick="filterG(this,'bank')" id="gc-bank">銀行</div>
-        <div class="cat-pill" onclick="filterG(this,'life')" id="gc-life">生活</div>
-        <div class="cat-pill" onclick="filterG(this,'work')" id="gc-work">仕事</div>
-        <div class="cat-pill" onclick="filterG(this,'health')" id="gc-health">医療</div>
-      </div>
-      <div class="guide-item" data-cat="bank" onclick="openGuide('yucho')">
-        <div class="g-emoji">🏦</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi1-t">ゆうちょ銀行 口座開設</div>
-          <div class="g-sub" id="gi1-s">必要書類・手順を写真付きで解説</div>
-          <div><span class="g-tag" id="gi1-tag">銀行</span><span class="g-time">📖 5<span id="gi1-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-      <div class="guide-item" data-cat="visa" onclick="openGuide('zairyu')">
-        <div class="g-emoji">🪪</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi2-t">在留カード 更新手続き</div>
-          <div class="g-sub" id="gi2-s">入管局での更新ガイド</div>
-          <div><span class="g-tag" id="gi2-tag">在留</span><span class="g-time">📖 8<span id="gi2-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-      <div class="guide-item" data-cat="health">
-        <div class="g-emoji">🏥</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi3-t">健康保険の使い方</div>
-          <div class="g-sub" id="gi3-s">病院での手続き・費用</div>
-          <div><span class="g-tag" id="gi3-tag">医療</span><span class="g-time">📖 6<span id="gi3-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-      <div class="guide-item" data-cat="life">
-        <div class="g-emoji">🛒</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi4-t">ミャンマー食材が買えるお店</div>
-          <div class="g-sub" id="gi4-s">東京・近郊のおすすめ</div>
-          <div><span class="g-tag" id="gi4-tag">生活</span><span class="g-time">📖 4<span id="gi4-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-      <div class="guide-item" data-cat="work">
-        <div class="g-emoji">💴</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi5-t">給与明細の読み方</div>
-          <div class="g-sub" id="gi5-s">控除・手取りを正しく理解</div>
-          <div><span class="g-tag" id="gi5-tag">仕事</span><span class="g-time">📖 5<span id="gi5-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-      <div class="guide-item" data-cat="visa">
-        <div class="g-emoji">✈️</div>
-        <div style="flex:1">
-          <div class="g-title" id="gi6-t">一時帰国 手続きまとめ</div>
-          <div class="g-sub" id="gi6-s">帰国前・帰国後のチェックリスト</div>
-          <div><span class="g-tag" id="gi6-tag">在留</span><span class="g-time">📖 7<span id="gi6-min">分</span></span></div>
-        </div>
-        <div class="g-arrow">›</div>
-      </div>
-    </div>
-
-    <!-- GUIDE DETAIL yucho -->
-    <div class="gdetail" id="detail-yucho">
-      <div class="gback" onclick="closeGuide()">‹ <span id="gback-lbl">ガイド一覧</span></div>
-      <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px" id="gd-tag">銀行</div>
-      <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:4px" id="gd-title">ゆうちょ銀行 口座開設</div>
-      <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif" id="gd-subtitle">ဘဏ်ကောင့်ဖွင့်နည်း လမ်းညွှန်</div>
-      <div class="gcontent">
-        <h3 id="gd-need">必要なもの</h3>
-        <div class="card-sm" style="margin-bottom:14px">
-          <div style="display:flex;flex-direction:column;gap:8px">
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>🪪</span> 在留カード</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>🛂</span> パスポート</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>📋</span> 住民票（任意）</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>🖊️</span> 印鑑 または サイン</div>
-          </div>
-        </div>
-        <h3 id="gd-steps">手順</h3>
-        <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle" id="gs1t">近くのゆうちょ銀行へ行く</div><div class="gsdesc" id="gs1d">「口座開設をお願いします」と窓口で伝えましょう。</div></div></div>
-        <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle" id="gs2t">申込書に記入する</div><div class="gsdesc" id="gs2d">名前はパスポートと同じローマ字で。住所は在留カードの住所をそのまま記入。</div></div></div>
-        <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle" id="gs3t">書類を提出・審査</div><div class="gsdesc" id="gs3d">在留カードとパスポートを提出。約15〜30分待ちます。</div></div></div>
-        <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle" id="gs4t">通帳・カード受け取り</div><div class="gsdesc" id="gs4d">通帳はその場でもらえます。キャッシュカードは郵送（1〜2週間後）。</div></div></div>
-        <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text" id="gd-tip">在留期間が3ヶ月以上あれば開設可能。「特定技能のビザがあります」と伝えるとスムーズです。</div></div>
-      </div>
-    </div>
-
-    <!-- GUIDE DETAIL zairyu -->
-    <div class="gdetail" id="detail-zairyu">
-      <div class="gback" onclick="closeGuide()">‹ <span id="gback-lbl2">ガイド一覧</span></div>
-      <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">在留・ビザ</div>
-      <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:4px">在留カード 更新</div>
-      <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">နေထိုင်ခွင့်ကတ် သက်တမ်းတိုးနည်း</div>
-      <div class="gcontent">
-        <h3>必要なもの</h3>
-        <div class="card-sm" style="margin-bottom:14px">
-          <div style="display:flex;flex-direction:column;gap:8px">
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>🪪</span> 現在の在留カード</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>🛂</span> パスポート</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>📄</span> 申請書（入管でもらえる）</div>
-            <div style="display:flex;gap:9px;align-items:center;font-size:12px;color:var(--text2)"><span>💴</span> 収入印紙 ¥4,000</div>
-          </div>
-        </div>
-        <h3>手順</h3>
-        <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle">期限3ヶ月前から申請可能</div><div class="gsdesc">期限が切れる3ヶ月前から更新申請ができます。早めに動きましょう。</div></div></div>
-        <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle">最寄りの入管局へ</div><div class="gsdesc">東京は品川の東京出入国在留管理局。事前に予約できます（onlineで）。</div></div></div>
-        <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle">書類を提出</div><div class="gsdesc">窓口で申請書・パスポート・在留カードを提出。受付票をもらいます。</div></div></div>
-        <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle">ハガキが届いたら受け取り</div><div class="gsdesc">2〜4週間後にハガキが届きます。入管に行き新しいカードを受け取ります。</div></div></div>
-        <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text">申請中は古いカードで在留できます。期限が切れる前に必ず申請してください！</div></div>
-      </div>
-    </div>
-
-    <!-- BUDGET -->
-    <div class="page" id="page-budget">
-      <div class="bdg-hero">
-        <div class="bdg-lbl" id="b-lbl">今月の支出合計</div>
-        <div class="bdg-total">¥127,400</div>
-        <div class="bdg-sub" id="b-sub">予算 ¥150,000 のうち</div>
-        <div class="bdg-bar-row"><span id="b-used">使用済み 85%</span><span id="b-left">残り ¥22,600</span></div>
-        <div class="bdg-bar"><div class="bdg-fill" style="width:85%"></div></div>
-      </div>
-      <div class="sec" id="b-catsec">カテゴリ別</div>
-      <div class="bcat-grid">
-        <div class="bcat"><div class="bcat-icon">🏠</div><div class="bcat-name" id="bc1">家賃</div><div class="bcat-amt">¥45,000</div><div class="bcat-bar"><div class="bcat-fill" style="width:100%;background:var(--red)"></div></div></div>
-        <div class="bcat"><div class="bcat-icon">📤</div><div class="bcat-name" id="bc2">送金</div><div class="bcat-amt">¥52,000</div><div class="bcat-bar"><div class="bcat-fill" style="width:100%;background:var(--accent)"></div></div></div>
-        <div class="bcat"><div class="bcat-icon">🍜</div><div class="bcat-name" id="bc3">食費</div><div class="bcat-amt">¥18,400</div><div class="bcat-bar"><div class="bcat-fill" style="width:60%;background:var(--gold)"></div></div></div>
-        <div class="bcat"><div class="bcat-icon">🚃</div><div class="bcat-name" id="bc4">交通費</div><div class="bcat-amt">¥8,200</div><div class="bcat-bar"><div class="bcat-fill" style="width:40%;background:var(--blue)"></div></div></div>
-      </div>
-      <div class="sec" id="b-txsec">最近の取引</div>
-      <div class="card">
-        <div class="tx-item"><div class="tx-icon" style="background:rgba(0,212,170,0.12)">📤</div><div><div class="tx-name" id="tx1n">SBI Remit 送金</div><div class="tx-date">5月5日</div></div><div class="tx-amt tx-out">-¥52,000</div></div>
-        <div class="tx-item"><div class="tx-icon" style="background:rgba(255,107,107,0.12)">🏠</div><div><div class="tx-name" id="tx2n">家賃 5月分</div><div class="tx-date">5月1日</div></div><div class="tx-amt tx-out">-¥45,000</div></div>
-        <div class="tx-item"><div class="tx-icon" style="background:rgba(138,99,255,0.12)">💴</div><div><div class="tx-name" id="tx3n">給与入金</div><div class="tx-date">4月25日</div></div><div class="tx-amt tx-in">+¥198,000</div></div>
-        <div class="tx-item"><div class="tx-icon" style="background:rgba(240,180,41,0.12)">🛒</div><div><div class="tx-name" id="tx4n">業務スーパー</div><div class="tx-date">4月22日</div></div><div class="tx-amt tx-out">-¥4,280</div></div>
-      </div>
-    </div>
-
-    <!-- COMMUNITY -->
-    <div class="page" id="page-community">
-      <div class="ctabs">
-        <div class="ctab active" onclick="commTab(this,'board')" id="ct1">掲示板</div>
-        <div class="ctab" onclick="commTab(this,'map')" id="ct2">マップ</div>
-        <div class="ctab" onclick="commTab(this,'jobs')" id="ct3">求人</div>
-      </div>
-      <div id="comm-board">
-        <div class="comm-item">
-          <div class="comm-hdr"><div class="comm-av" style="background:#0060A8">K</div><div><div class="comm-user">Kaung Myat</div><div class="comm-time">2時間前</div></div><div class="comm-cat-badge" style="background:rgba(0,212,170,0.12);color:var(--accent)" id="cc1">送金</div></div>
-          <div class="comm-body">SBI Remit ကနေ CB Bank ကို ငွေလွှဲတော့ 1 ရက်ပဲကြာတယ် 🔥 လုပ်ကြည့်ပါ</div>
-          <div class="comm-foot"><div class="comm-act">👍 24</div><div class="comm-act">💬 8</div><div class="comm-act">↗ <span id="ca-share">シェア</span></div></div>
-        </div>
-        <div class="comm-item">
-          <div class="comm-hdr"><div class="comm-av" style="background:#E85D04">T</div><div><div class="comm-user">Thi Thi Win</div><div class="comm-time" id="comm-yesterday">昨日</div></div><div class="comm-cat-badge" style="background:rgba(240,180,41,0.12);color:var(--gold)" id="cc2">生活</div></div>
-          <div class="comm-body">新宿でミャンマー食材ぜんぶそろった！ ငါပျာ်ပါတယ် 😭🇲🇲</div>
-          <div class="comm-foot"><div class="comm-act">👍 67</div><div class="comm-act">💬 31</div><div class="comm-act">↗ <span id="ca-share2">シェア</span></div></div>
-        </div>
-        <div class="comm-item">
-          <div class="comm-hdr"><div class="comm-av" style="background:#8A63FF">M</div><div><div class="comm-user">Mi Mi Khaing</div><div class="comm-time">3日前</div></div><div class="comm-cat-badge" style="background:rgba(255,107,107,0.12);color:var(--red)" id="cc3">質問</div></div>
-          <div class="comm-body">在留カード更新 — 入管に何時間かかりましたか？🙏</div>
-          <div class="comm-foot"><div class="comm-act">👍 12</div><div class="comm-act">💬 19</div><div class="comm-act">↗ <span id="ca-share3">シェア</span></div></div>
-        </div>
-      </div>
-      <div id="comm-map" style="display:none">
-        <div class="map-ph"><span>🗺️</span><p id="map-soon">近日公開</p></div>
-        <div class="sec" id="comm-nearby">近くのスポット</div>
-        <div class="card">
-          <div class="place-item"><div class="place-icon">🛒</div><div><div class="place-name" id="pl1">ミャンマー食材店</div><div class="place-type" id="pl1t">食材・雑貨</div></div><div class="place-dist">1.2km</div></div>
-          <div class="place-item"><div class="place-icon">🍜</div><div><div class="place-name" id="pl2">モヒンガー食堂</div><div class="place-type" id="pl2t">ミャンマー料理</div></div><div class="place-dist">2.4km</div></div>
-          <div class="place-item"><div class="place-icon">🏦</div><div><div class="place-name" id="pl3">ゆうちょ銀行</div><div class="place-type" id="pl3t">銀行・ATM</div></div><div class="place-dist">0.8km</div></div>
-          <div class="place-item"><div class="place-icon">⛩️</div><div><div class="place-name" id="pl4">ミャンマー仏教寺院</div><div class="place-type" id="pl4t">寺院</div></div><div class="place-dist">3.1km</div></div>
-        </div>
-      </div>
-      <div id="comm-jobs" style="display:none">
-        <div class="comm-item">
-          <div class="comm-hdr"><div class="comm-av" style="background:#0A2845;font-size:18px">🏭</div><div><div class="comm-user" id="job1-loc">埼玉県 · 製造業</div><div class="comm-time" id="job-new">新着</div></div><div class="comm-cat-badge" style="background:rgba(0,212,170,0.12);color:var(--accent)">特定技能</div></div>
-          <div class="comm-body" style="font-family:'Syne',sans-serif;font-size:13px" id="job1-desc">食品製造ライン。月給 ¥200,000〜。寮あり。ミャンマー人スタッフ在籍。</div>
-          <div class="comm-foot"><div class="comm-act" id="ca-contact">📞 問い合わせ</div><div class="comm-act">↗ シェア</div></div>
-        </div>
-        <div class="comm-item">
-          <div class="comm-hdr"><div class="comm-av" style="background:#0A2845;font-size:18px">🍽️</div><div><div class="comm-user" id="job2-loc">東京都 · 飲食業</div><div class="comm-time">2日前</div></div><div class="comm-cat-badge" style="background:rgba(240,180,41,0.12);color:var(--gold)">アルバイト</div></div>
-          <div class="comm-body" style="font-family:'Syne',sans-serif;font-size:13px" id="job2-desc">ミャンマー料理レストラン。日本語不問。時給 ¥1,100〜。</div>
-          <div class="comm-foot"><div class="comm-act" id="ca-contact2">📞 問い合わせ</div><div class="comm-act">↗ シェア</div></div>
-        </div>
-      </div>
-    </div>
-
-  </div><!-- /scroll -->
-
-  <!-- BOTTOM NAV -->
-  <div class="nav">
-    <div class="nav-item active" onclick="goPage('home')" id="nav-home"><div class="nav-icon">🏠</div><div class="nav-label" id="nl1">ホーム</div></div>
-    <div class="nav-item" onclick="goPage('compare')" id="nav-compare"><div class="nav-icon">💱</div><div class="nav-label" id="nl2">送金比較</div></div>
-    <div class="nav-item" onclick="goPage('guide')" id="nav-guide"><div class="nav-icon">📖</div><div class="nav-label" id="nl3">ガイド</div></div>
-    <div class="nav-item" onclick="goPage('budget')" id="nav-budget"><div class="nav-icon">💰</div><div class="nav-label" id="nl4">予算</div></div>
-    <div class="nav-item" onclick="goPage('community')" id="nav-community"><div class="nav-icon">👥</div><div class="nav-label" id="nl5">コミュニティ</div></div>
-  </div>
-
-</div><!-- /app -->
-
-<!-- RATE UPDATE MODAL -->
-<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
-  <div class="modal">
-    <div class="modal-handle"></div>
-    <div class="modal-title" id="modal-title">📝 レートを手動更新</div>
-    <div class="modal-sub" id="modal-sub">各社の今日のレートを入力してください（JPY→MMK）</div>
-    <div class="rate-input-row"><div class="ri-logo" style="background:#0060A8">SBI</div><div class="ri-name">SBI Remit</div><input class="ri-input" id="mi1" type="number" step="0.1" value="28.4"></div>
-    <div class="rate-input-row"><div class="ri-logo" style="background:#E85D04">KYO</div><div class="ri-name">KYODAI</div><input class="ri-input" id="mi2" type="number" step="0.1" value="27.9"></div>
-    <div class="rate-input-row"><div class="ri-logo" style="background:#163300">WIS</div><div class="ri-name">Wise</div><input class="ri-input" id="mi3" type="number" step="0.1" value="27.6"></div>
-    <div class="rate-input-row"><div class="ri-logo" style="background:#37517E">WU</div><div class="ri-name">Western Union</div><input class="ri-input" id="mi4" type="number" step="0.1" value="26.2"></div>
-    <button class="save-btn" id="modal-save" onclick="saveRates()">レートを保存する</button>
-    <button class="cancel-btn" id="modal-cancel" onclick="closeModal()">キャンセル</button>
+ 
+<!-- LANG BAR -->
+<div class="lang-bar">
+  <div class="lang-title">မြန်မာ<span>Pay</span></div>
+  <div class="lang-pills">
+    <button class="lang-pill" onclick="setLang('my')">မြန်မာ</button>
+    <button class="lang-pill active" onclick="setLang('jp')">JP</button>
+    <button class="lang-pill" onclick="setLang('en')">EN</button>
   </div>
 </div>
-
+ 
+<!-- TICKER -->
+<div class="ticker">
+  <span class="live-dot"></span>
+  <span class="ticker-label" id="tl">ライブ</span>
+  <div style="overflow:hidden;flex:1">
+    <div class="ticker-scroll">
+      <span class="ticker-item"><span class="t-name">SBI</span><span class="t-rate" id="tk1">32.40</span><span class="t-up">▲</span></span>
+      <span class="ticker-item"><span class="t-name">KYODAI</span><span class="t-rate" id="tk2">31.80</span><span class="t-up">▲</span></span>
+      <span class="ticker-item"><span class="t-name">WU</span><span class="t-rate" id="tk3">29.80</span><span class="t-down">▼</span></span>
+      <span class="ticker-item"><span class="t-name">SBI</span><span class="t-rate">32.40</span><span class="t-up">▲</span></span>
+      <span class="ticker-item"><span class="t-name">KYODAI</span><span class="t-rate">31.80</span><span class="t-up">▲</span></span>
+      <span class="ticker-item"><span class="t-name">WU</span><span class="t-rate">29.80</span><span class="t-down">▼</span></span>
+    </div>
+  </div>
+</div>
+ 
+<div class="scroll" id="mainScroll">
+ 
+<!-- HOME -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <div class="hero-greeting" id="h-greeting">こんにちは 👋</div>
+    <div class="name-input-wrap" style="background:rgba(255,255,255,0.05);margin-bottom:10px;margin-top:4px">
+      <input class="name-input" id="userName" placeholder="名前を入力してください" oninput="saveName()" />
+    </div>
+    <div class="hero-sub" id="h-sub">今月の送金合計</div>
+    <div class="hero-amount">¥<span id="heroTotalSent">0</span></div>
+    <div class="hero-rate-pill">
+      <span class="live-dot"></span>
+      <span class="hero-rate-val" id="h-rate">読み込み中...</span>
+      <span class="hero-rate-src">SBI Remit</span>
+    </div>
+  </div>
+  <div class="alert-strip">
+    <div class="ai">🔔</div>
+    <div class="at">
+      <strong id="alert-title">レートアラート！</strong>
+      <span id="alert-body">SBIレート: <span id="alertRate">-</span> MMK / JPY。今日のレートを確認してください。</span>
+    </div>
+  </div>
+  <div class="quick-grid">
+    <div class="qb" onclick="goPage('compare')"><div class="qb-icon" style="background:rgba(0,212,170,0.15)">💱</div><div class="qb-label" id="q1">送金比較</div></div>
+    <div class="qb" onclick="goPage('guide')"><div class="qb-icon" style="background:rgba(240,180,41,0.15)">📖</div><div class="qb-label" id="q2">生活ガイド</div></div>
+    <div class="qb" onclick="goPage('budget')"><div class="qb-icon" style="background:rgba(138,99,255,0.15)">💰</div><div class="qb-label" id="q3">予算管理</div></div>
+    <div class="qb" onclick="openModal('rate-modal')"><div class="qb-icon" style="background:rgba(77,159,255,0.15)">📝</div><div class="qb-label" id="q4">レート更新</div></div>
+  </div>
+  <div class="sec"><span id="h-ratesec">ライブレート (JPY→MMK)</span><span class="sec-more" onclick="goPage('compare')" id="h-seebtn">比較する →</span></div>
+  <div class="card">
+    <div class="rate-row"><div class="rl"><div class="rlogo" style="background:#0060A8">SBI</div><div><div class="rname">SBI Remit</div><div class="rfee" id="rf1">手数料 ¥800 · 1日</div></div></div><div><div class="rval" id="d-r1">32.40</div><span class="rbadge b-best" id="rb1">最安値</span></div></div>
+    <div class="rate-row"><div class="rl"><div class="rlogo" style="background:#E85D04">KYO</div><div><div class="rname">KYODAI</div><div class="rfee" id="rf2">手数料 ¥700 · 翌日</div></div></div><div><div class="rval" id="d-r2">31.80</div><span class="rbadge b-mid" id="rb2">普通</span></div></div>
+    <div class="rate-row"><div class="rl"><div class="rlogo" style="background:#37517E">WU</div><div><div class="rname">Western Union</div><div class="rfee" id="rf4">手数料 ¥1,500 · 即時</div></div></div><div><div class="rval" id="d-r4">29.80</div><span class="rbadge b-high" id="rb4">高め</span></div></div>
+  </div>
+  <div class="sec" style="cursor:pointer" onclick="openModal('rate-modal')"><span id="h-updatelbl">📝 レートを手動更新</span><span style="color:var(--accent);font-size:11px" id="h-updatebtn">更新する →</span></div>
+</div>
+ 
+<!-- COMPARE — 3 companies only (Wise removed) -->
+<div class="page" id="page-compare">
+  <div class="amt-wrap">
+    <div class="amt-lbl" id="c-lbl">送金額 (JPY)</div>
+    <input class="amt-input" type="number" id="amtInput" placeholder="50000" value="50000" oninput="calcRates()">
+    <div class="amt-sub" id="c-sub">¥50,000 を送る場合の受取額 (MMK)</div>
+  </div>
+  <div class="savings-bar"><div class="sb-text" id="c-savelbl">SBI Remitを使うと銀行より節約</div><div class="sb-amt" id="c-saveamt">+MMK</div></div>
+  <div class="sec" id="c-sec">受取金額 比較</div>
+  <div class="cmp-item best">
+    <div class="cmp-badge" id="c-badge">おすすめ</div>
+    <div class="cmp-top"><div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#0060A8">SBI</div><div><div class="cmp-name">SBI Remit</div></div></div><div><div class="cmp-rcv" id="cr1">-</div><div class="cmp-mmk">MMK</div></div></div>
+    <div class="cmp-meta"><div class="cm">⏱ 1〜2日</div><div class="cm">💴 ¥800</div><div class="cm">🏦 CB Bank対応</div></div>
+  </div>
+  <div class="cmp-item">
+    <div class="cmp-top"><div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#E85D04">KYO</div><div><div class="cmp-name">KYODAI Remittance</div></div></div><div><div class="cmp-rcv" id="cr2" style="color:var(--text2)">-</div><div class="cmp-mmk">MMK</div></div></div>
+    <div class="cmp-meta"><div class="cm">⏱ 翌日</div><div class="cm">💴 ¥700</div><div class="cm">🏧 ゆうちょATM</div></div>
+  </div>
+  <div class="cmp-item">
+    <div class="cmp-top"><div style="display:flex;align-items:center;gap:9px"><div class="cmp-logo" style="background:#37517E">WU</div><div><div class="cmp-name">Western Union</div></div></div><div><div class="cmp-rcv" id="cr3" style="color:var(--text2)">-</div><div class="cmp-mmk">MMK</div></div></div>
+    <div class="cmp-meta"><div class="cm">⏱ 即時</div><div class="cm">💴 ¥1,500</div><div class="cm">💵 現金受取OK</div></div>
+  </div>
+</div>
+ 
+<!-- GUIDE -->
+<div class="page" id="page-guide">
+  <div class="cat-scroll">
+    <div class="cat-pill active" onclick="filterG(this,'all')">All</div>
+    <div class="cat-pill" onclick="filterG(this,'visa')">Visa</div>
+    <div class="cat-pill" onclick="filterG(this,'bank')">Banking</div>
+    <div class="cat-pill" onclick="filterG(this,'life')">Daily Life</div>
+    <div class="cat-pill" onclick="filterG(this,'work')">Work</div>
+    <div class="cat-pill" onclick="filterG(this,'health')">Health</div>
+  </div>
+  <div class="guide-item" data-cat="bank" onclick="openGuide('yucho')"><div class="g-emoji">🏦</div><div style="flex:1"><div class="g-title">ゆうちょ銀行 口座開設</div><div class="g-sub">Japan Post Bank account opening</div><div><span class="g-tag">Banking</span><span class="g-time">📖 5 min</span></div></div><div class="g-arrow">›</div></div>
+  <div class="guide-item" data-cat="visa" onclick="openGuide('zairyu')"><div class="g-emoji">🪪</div><div style="flex:1"><div class="g-title">在留カード 更新手続き</div><div class="g-sub">Residence card renewal — 収入印紙 ¥5,500</div><div><span class="g-tag">Visa</span><span class="g-time">📖 8 min</span></div></div><div class="g-arrow">›</div></div>
+  <div class="guide-item" data-cat="health" onclick="openGuide('kenko')"><div class="g-emoji">🏥</div><div style="flex:1"><div class="g-title">健康保険の使い方</div><div class="g-sub">Health insurance guide</div><div><span class="g-tag">Health</span><span class="g-time">📖 6 min</span></div></div><div class="g-arrow">›</div></div>
+  <div class="guide-item" data-cat="life" onclick="openGuide('grocery')"><div class="g-emoji">🛒</div><div style="flex:1"><div class="g-title">ミャンマー食材が買えるお店</div><div class="g-sub">Myanmar grocery stores in Japan</div><div><span class="g-tag">Daily Life</span><span class="g-time">📖 4 min</span></div></div><div class="g-arrow">›</div></div>
+  <div class="guide-item" data-cat="work" onclick="openGuide('kyuyo')"><div class="g-emoji">💴</div><div style="flex:1"><div class="g-title">給与明細の読み方</div><div class="g-sub">How to read your payslip</div><div><span class="g-tag">Work</span><span class="g-time">📖 5 min</span></div></div><div class="g-arrow">›</div></div>
+  <div class="guide-item" data-cat="visa" onclick="openGuide('kikoku')"><div class="g-emoji">✈️</div><div style="flex:1"><div class="g-title">一時帰国 手続きまとめ</div><div class="g-sub">Temporary return to Myanmar checklist</div><div><span class="g-tag">Visa</span><span class="g-time">📖 7 min</span></div></div><div class="g-arrow">›</div></div>
+</div>
+ 
+<!-- GUIDE DETAILS -->
+ 
+<!-- ゆうちょ -->
+<div class="gdetail" id="detail-yucho">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Banking</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">ゆうちょ銀行 口座開設</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">Japan Post Bank ကောင့်ဖွင့်နည်း</div>
+  <div class="gcontent">
+    <h3>必要なもの / What you need</h3>
+    <div class="card-sm" style="margin-bottom:14px">
+      <div class="greq-item"><span>🪪</span><div><div>在留カード (Residence Card)</div><div class="greq-my">နေထိုင်ခွင့်ကတ် — မဖြစ်မနေလိုသည်</div></div></div>
+      <div class="greq-item"><span>🛂</span><div><div>パスポート (Passport)</div><div class="greq-my">နိုင်ငံကူးလက်မှတ် — မဖြစ်မနေလိုသည်</div></div></div>
+      <div class="greq-item"><span>📋</span><div><div>住民票 (Residence certificate) — 任意</div><div class="greq-my">မှတ်ပုံတင်စာ — မရှိလည်းရသည်</div></div></div>
+      <div class="greq-item"><span>🖊️</span><div><div>印鑑 or サイン (Stamp or Signature)</div><div class="greq-my">လက်မှတ် သို့မဟုတ် တံဆိပ်ကော်</div></div></div>
+    </div>
+    <h3>手順 / Steps</h3>
+    <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle">近くのゆうちょ銀行・郵便局へ行く</div><div class="gsdesc">窓口で「口座開設をお願いします」と伝える。営業時間: 平日 9:00〜16:00</div><div class="gsdesc-my">နီးစပ်ရာ Japan Post Bank သို့ သွားပြီး ဝန်ထမ်းကို "口座開設をお願いします" ဟုပြောပါ</div></div></div>
+    <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle">申込書に記入する</div><div class="gsdesc">名前: パスポートと同じローマ字 / 住所: 在留カードの住所そのまま / 職業: 会社員 (kaishain)</div><div class="gsdesc-my">နာမည်ကို passport ထဲမှ ရောမန်လုံးဖြင့် ရေးပါ</div></div></div>
+    <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle">書類確認・審査 (15〜30分)</div><div class="gsdesc">在留カードとパスポートを提出。スタッフが確認します。約15〜30分かかります。</div><div class="gsdesc-my">ကတ်နှင့် passport တင်ပါ။ မိနစ် 15-30 ခန့် စောင့်ရသည်</div></div></div>
+    <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle">通帳受け取り / キャッシュカードは郵送</div><div class="gsdesc">通帳 (passbook): その場でもらえる。キャッシュカード: 1〜2週間後に郵送されます。</div><div class="gsdesc-my">Bank book ကိုထိုနေ့ချင်းရမည်။ Cash card ကို 1-2 ပတ်အတွင်း စာပို့သည်</div></div></div>
+    <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text"><strong style="color:var(--gold)">ポイント:</strong> 在留期間3ヶ月以上で開設可能。「特定技能のビザがあります」と伝えるとスムーズ。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">နေထိုင်ခွင့် ၃ လကျော်ရှိလျှင် ဖွင့်နိုင်သည်</span></div></div>
+  </div>
+</div>
+ 
+<!-- 在留カード -->
+<div class="gdetail" id="detail-zairyu">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Visa</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">在留カード 更新手続き</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">နေထိုင်ခွင့်ကတ် သက်တမ်းတိုးနည်း</div>
+  <div class="gcontent">
+    <h3>必要なもの / What you need</h3>
+    <div class="card-sm" style="margin-bottom:14px">
+      <div class="greq-item"><span>🪪</span><div><div>現在の在留カード (Current residence card)</div><div class="greq-my">လက်ရှိ နေထိုင်ခွင့်ကတ်</div></div></div>
+      <div class="greq-item"><span>🛂</span><div><div>パスポート (Passport)</div><div class="greq-my">နိုင်ငံကူးလက်မှတ်</div></div></div>
+      <div class="greq-item"><span>📄</span><div><div>在留期間更新許可申請書 (Application form — free at immigration)</div><div class="greq-my">လျှောက်လွှာ — immigration ရုံးမှ အခမဲ့ရနိုင်</div></div></div>
+      <div class="greq-item"><span>💴</span><div><div>収入印紙 ¥5,500 (Revenue stamp) ← 2024年に¥4,000から値上がり</div><div class="greq-my">ငွေတံဆိပ် ¥5,500 — ဘဏ်ခွဲ သို့မဟုတ် ဆိပ်ကမ်းမှ ဝယ်နိုင်</div></div></div>
+      <div class="greq-item"><span>📸</span><div><div>写真 4cm×3cm 1枚 (Photo)</div><div class="greq-my">ဓာတ်ပုံ 4cm×3cm — ၁ ပုံ</div></div></div>
+    </div>
+    <h3>手順 / Steps</h3>
+    <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle">期限3ヶ月前から申請可能</div><div class="gsdesc">在留カードの有効期限が切れる3ヶ月前から申請できます。早めに行動しましょう。</div><div class="gsdesc-my">ကတ်သက်တမ်းကုန်မည့် ၃ လအလိုမှ စတင်လျှောက်နိုင်သည်</div></div></div>
+    <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle">入管局へ行く (事前予約推奨)</div><div class="gsdesc">東京: 品川 東京出入国在留管理局 (Shinagawa). オンライン予約: www.iro.moj.go.jp</div><div class="gsdesc-my">တိုကျို: Shinagawa Immigration Bureau။ Online ကြိုတင်ချိန်းဆိုနိုင်သည်</div></div></div>
+    <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle">書類を提出・番号札を受け取る</div><div class="gsdesc">窓口で書類全部を提出。番号札と受付票をもらいます。待ち時間: 1〜3時間</div><div class="gsdesc-my">စာရွက်များ တင်ပြီး နံပါတ်ကတ်ယူပါ။ ၁-၃ နာရီ စောင့်ရနိုင်သည်</div></div></div>
+    <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle">ハガキが届いたら受け取りに行く</div><div class="gsdesc">約2〜4週間後にハガキ(postcard)が自宅に届きます。それを持って再度入管へ。新しい在留カードを受け取ります。</div><div class="gsdesc-my">၂-၄ ပတ်အတွင်း ဆောင်းကတ်ရောက်မည်။ ၎င်းကိုယူ၍ immigration ပြန်သွားပြီး ကတ်ယူပါ</div></div></div>
+    <div class="gtip"><div class="gtip-icon">⚠️</div><div class="gtip-text"><strong style="color:var(--red)">重要:</strong> 収入印紙は現在¥5,500です（2024年4月〜）。古い情報の¥4,000は間違いです。郵便局またはコンビニで購入できます。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">ငွေတံဆိပ် ¥5,500 ဖြစ်သည် (2024 ပြောင်းလဲ)</span></div></div>
+    <div class="gtip" style="margin-top:8px"><div class="gtip-icon">💡</div><div class="gtip-text">申請中でも古い在留カードで在留できます。期限が切れる前に必ず申請してください！<br><span style="font-family:'Noto Sans Myanmar',sans-serif">လျှောက်ထားနေစဉ် ဟောင်းသောကတ်ဖြင့် ဆက်နေနိုင်သည်</span></div></div>
+  </div>
+</div>
+ 
+<!-- 健康保険 -->
+<div class="gdetail" id="detail-kenko">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Health</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">健康保険の使い方</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">ကျန်းမာရေးအာမခံ အသုံးပြုနည်း</div>
+  <div class="gcontent">
+    <h3>健康保険とは / What is it?</h3>
+    <p>日本では、働いている外国人は必ず健康保険に加入します。病院での医療費が<strong style="color:var(--accent)">30%の自己負担</strong>になります（残り70%は保険が払います）。</p>
+    <p style="font-family:'Noto Sans Myanmar',sans-serif;font-size:12px;color:var(--text3)">ဂျပန်တွင် အလုပ်လုပ်သောနိုင်ငံခြားသားများ ကျန်းမာရေးအာမခံ ဝင်ရမည်။ ဆေးရုံကုန်ကျစရိတ်၏ 30% သာ ကိုယ်တိုင်ပေးရသည်</p>
+    <h3>カードの使い方 / How to use</h3>
+    <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle">病院の受付で保険証を見せる</div><div class="gsdesc">「保険証をお持ちですか？」と聞かれたら健康保険証を出す。</div><div class="gsdesc-my">ဆေးရုံ reception တွင် ကျန်းမာရေးကတ်ပြပါ</div></div></div>
+    <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle">診察を受ける</div><div class="gsdesc">医師の診察を受けます。翻訳アプリ（Google翻訳）を使うと便利です。</div><div class="gsdesc-my">ဆရာဝန်နှင့် တွေ့ဆုံသည်။ Google Translate သုံးလျှင် ပိုကောင်းသည်</div></div></div>
+    <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle">会計で30%を支払う</div><div class="gsdesc">診察後、窓口で費用の30%だけ支払います。例: 合計¥10,000なら自己負担は¥3,000。</div><div class="gsdesc-my">ကုန်ကျစရိတ်၏ 30% သာ ပေးရသည်။ ¥10,000 ဆိုလျှင် ¥3,000 သာပေးရမည်</div></div></div>
+    <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle">薬を受け取る（調剤薬局）</div><div class="gsdesc">処方箋(shohousen)をもらったら、近くの調剤薬局(pharmacy)に持っていきます。薬代も30%負担です。</div><div class="gsdesc-my">ဆေးညွှန်းစာ ရရှိပြီးနောက် pharmacy သို့ သွားဆေးထုတ်ပါ</div></div></div>
+    <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text"><strong style="color:var(--gold)">保険証を忘れた場合:</strong> 一旦100%支払い、後で会社または市役所に申請して70%を返金してもらえます。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">ကတ်မပါလျှင် အရင် 100% ပေးပြီး နောက်မှ 70% ပြန်ရနိုင်သည်</span></div></div>
+    <div class="gtip" style="margin-top:8px"><div class="gtip-icon">🚑</div><div class="gtip-text"><strong style="color:var(--red)">緊急の場合:</strong> 救急車は <strong>119</strong> に電話。無料で来てくれます。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">အရေးပေါ်ဆိုလျှင် 119 ကိုဖုန်းဆက်ပါ</span></div></div>
+  </div>
+</div>
+ 
+<!-- Grocery -->
+<div class="gdetail" id="detail-grocery">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Daily Life</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">ミャンマー食材が買えるお店</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">မြန်မာ ကုန်ပစ္စည်း ဝယ်ရနိုင်သောဆိုင်များ</div>
+  <div class="gcontent">
+    <div class="gtip" style="margin-bottom:14px"><div class="gtip-icon">📍</div><div class="gtip-text">店舗情報は随時更新します。住所・営業時間は変わることがあるので、訪問前にGoogle Mapsで確認してください。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">ဆိုင်အချက်အလက်များ ပြောင်းလဲနိုင်သဖြင့် Google Maps တွင် စစ်ဆေးပါ</span></div></div>
+    <h3>東京エリア / Tokyo Area</h3>
+    <div class="gstep"><div class="gsnum" style="background:var(--gold);color:#0A1628">🛒</div><div><div class="gstitle">新宿 ミャンマー食材店（池林房ビル周辺）</div><div class="gsdesc">エリア: 新宿区 / 品揃え: 魚醤(ngapi)、タマリンド、ミャンマー米、即席麺</div><div class="gsdesc-my">ငပိ၊ မန်ကျည်းသီး၊ မြန်မာဆန်၊ ထမင်းချက်ချင်း အစရှိသည် ရောင်းသည်</div></div></div>
+    <div class="gstep"><div class="gsnum" style="background:var(--gold);color:#0A1628">🛒</div><div><div class="gstitle">上野 アジア食材店（アメ横商店街）</div><div class="gsdesc">エリア: 上野駅 徒歩5分 / 品揃え: アジア全般の食材。ミャンマー食材も一部あり。</div><div class="gsdesc-my">Ueno station မှ ၅ မိနစ်လမ်းလျှောက်ရသည်</div></div></div>
+    <div class="gstep"><div class="gsnum" style="background:var(--gold);color:#0A1628">🛒</div><div><div class="gstitle">錦糸町 アジアン食材マーケット</div><div class="gsdesc">エリア: 墨田区 錦糸町駅 徒歩8分 / ミャンマー・タイ・インド食材など</div><div class="gsdesc-my">Kinshicho station မှ ၈ မိနစ်</div></div></div>
+    <h3>オンライン / Online Shopping</h3>
+    <div class="gstep"><div class="gsnum" style="background:var(--blue);color:white">🌐</div><div><div class="gstitle">Amazon Japan — ミャンマー食材検索</div><div class="gsdesc">「ミャンマー 食材」で検索。魚醤、タマリンドペーストなどが購入できます。全国配送。</div><div class="gsdesc-my">Amazon Japan တွင် "ミャンマー 食材" ဟုရှာပါ</div></div></div>
+    <div class="gstep"><div class="gsnum" style="background:var(--blue);color:white">🌐</div><div><div class="gstitle">楽天市場 — アジア食材専門店</div><div class="gsdesc">「ミャンマー」で検索。専門店から直接購入できます。</div><div class="gsdesc-my">Rakuten တွင် "ミャンマー" ဟုရှာပါ</div></div></div>
+    <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text">あなたの地域のお店を知っていたら、ぜひコミュニティに投稿してください！<br><span style="font-family:'Noto Sans Myanmar',sans-serif">သင့်ဒေသတွင် ဆိုင်သိပါက Community တွင် မျှဝေပါ</span></div></div>
+  </div>
+</div>
+ 
+<!-- 給与明細 -->
+<div class="gdetail" id="detail-kyuyo">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Work</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">給与明細の読み方</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">လစာဆလစ် ဖတ်နည်း</div>
+  <div class="gcontent">
+    <h3>主要な項目 / Key items</h3>
+    <div class="card-sm" style="margin-bottom:14px">
+      <div class="greq-item"><span>💰</span><div><div><strong>基本給 (kihonkyu)</strong> — Base salary</div><div class="greq-my">အခြေခံ လစာ</div></div></div>
+      <div class="greq-item"><span>➕</span><div><div><strong>残業手当 (zangyou teate)</strong> — Overtime pay</div><div class="greq-my">နာရီပိုကြေး</div></div></div>
+      <div class="greq-item"><span>➖</span><div><div><strong>健康保険 (kenkou hoken)</strong> — Health insurance deduction</div><div class="greq-my">ကျန်းမာရေးအာမခံ နုတ်ယူငွေ</div></div></div>
+      <div class="greq-item"><span>➖</span><div><div><strong>厚生年金 (kousei nenkin)</strong> — Pension deduction</div><div class="greq-my">ပင်စင် နုတ်ယူငွေ</div></div></div>
+      <div class="greq-item"><span>➖</span><div><div><strong>所得税 (shotokuzei)</strong> — Income tax</div><div class="greq-my">ဝင်ငွေခွန်</div></div></div>
+      <div class="greq-item"><span>✅</span><div><div><strong>差引支給額 (sashihiki shikyuugaku)</strong> — Take-home pay</div><div class="greq-my">လက်ခံငွေ (hand-take pay)</div></div></div>
+    </div>
+    <div class="gtip"><div class="gtip-icon">💡</div><div class="gtip-text"><strong style="color:var(--gold)">計算方法:</strong> 基本給 + 各手当 − 社会保険 − 税金 = 差引支給額 (手取り)<br><span style="font-family:'Noto Sans Myanmar',sans-serif">အခြေခံလစာ + ထောက်ပံ့ကြေး - နုတ်ယူငွေများ = လက်ခံငွေ</span></div></div>
+    <div class="gtip" style="margin-top:8px"><div class="gtip-icon">⚠️</div><div class="gtip-text">明細の金額に間違いがあると思ったら、すぐに会社の担当者に「給与明細について確認したいことがあります」と伝えましょう。<br><span style="font-family:'Noto Sans Myanmar',sans-serif">လစာမှားယွင်းနေသည်ဟု ထင်ရပါက ကုမ္ပဏီဝန်ထမ်းကို ချက်ချင်းမေးပါ</span></div></div>
+  </div>
+</div>
+ 
+<!-- 一時帰国 -->
+<div class="gdetail" id="detail-kikoku">
+  <div class="gback" onclick="closeGuide()">‹ Guide List</div>
+  <div style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:0.6px;margin-bottom:6px">Visa</div>
+  <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:2px">一時帰国 手続きまとめ</div>
+  <div style="font-size:13px;color:var(--text3);margin-bottom:18px;font-family:'Noto Sans Myanmar',sans-serif">မြန်မာပြည် ယာယီပြန်ခြင်း — မှတ်ချက်များ</div>
+  <div class="gcontent">
+    <h3>帰国前チェック / Before leaving</h3>
+    <div class="gstep"><div class="gsnum">1</div><div><div class="gstitle">再入国許可 (Reentry permit) を確認</div><div class="gsdesc">特定技能ビザの方は「みなし再入国許可」があります。出国後1年以内に再入国すれば在留資格は維持されます。1年を超えると在留資格が消えます！</div><div class="gsdesc-my">ထွက်ခွာသည့်နေ့မှ ၁ နှစ်အတွင်း ပြန်ဝင်ရမည်။ ကျော်လွန်ပါက ဗီဇာ ပျက်သည်</div></div></div>
+    <div class="gstep"><div class="gsnum">2</div><div><div class="gstitle">出国カードに「みなし再入国」にチェック</div><div class="gsdesc">空港の出国カード(departure card)に「みなし再入国許可による出国」にチェックを忘れずに。チェックしないと再入国許可なしとみなされます。</div><div class="gsdesc-my">လေဆိပ် departure card တွင် "みなし再入国" ကွက်လပ်တွင် အမှတ်ပေးရမည်</div></div></div>
+    <div class="gstep"><div class="gsnum">3</div><div><div class="gstitle">会社・担当者に連絡する</div><div class="gsdesc">帰国日程を必ず事前に会社と就労支援担当者に伝えましょう。</div><div class="gsdesc-my">ကုမ္ပဏီနှင့် လုပ်ငန်းပံ့ပိုးသူကို ရက်စွဲ ကြိုတင်အကြောင်းကြားပါ</div></div></div>
+    <h3>帰国後・再入国時 / On return</h3>
+    <div class="gstep"><div class="gsnum">4</div><div><div class="gstitle">空港入管で在留カードを提示</div><div class="gsdesc">帰国後の入国審査で在留カードを提示。新しいカードが発行される場合があります。</div><div class="gsdesc-my">ပြန်ရောက်သောအခါ immigration တွင် ကတ်ပြပါ</div></div></div>
+    <div class="gtip"><div class="gtip-icon">⚠️</div><div class="gtip-text"><strong style="color:var(--red)">重要:</strong> 在留カードの有効期限が切れている場合は、帰国前に必ず更新してください！<br><span style="font-family:'Noto Sans Myanmar',sans-serif">ကတ်သက်တမ်းကုန်ဆုံးနေပါက ပြည်ပမသွားမီ ကြိုတင်သက်တမ်းတိုးရမည်</span></div></div>
+  </div>
+</div>
+ 
+<!-- BUDGET — fully editable -->
+<div class="page" id="page-budget">
+  <div class="bdg-hero">
+    <div class="bdg-lbl" id="b-lbl">今月の支出合計</div>
+    <div class="bdg-total" onclick="openModal('budget-modal')">¥<span id="bdgSpent">0</span> <span class="bdg-edit-icon">✏️</span></div>
+    <div class="bdg-sub">予算 ¥<span id="bdgBudget">150,000</span> のうち</div>
+    <div class="bdg-bar-row"><span id="b-used">使用済み 0%</span><span id="b-left">残り ¥0</span></div>
+    <div class="bdg-bar"><div class="bdg-fill" id="bdgBarFill" style="width:0%"></div></div>
+  </div>
+  <div class="sec">カテゴリ別 <span class="sec-more" onclick="openModal('cat-modal')">+ 編集</span></div>
+  <div class="bcat-grid" id="bcatGrid"></div>
+  <div class="add-tx-btn" onclick="openModal('tx-modal')">＋ 取引を追加する</div>
+  <div class="sec">最近の取引</div>
+  <div class="card" id="txList"><div style="text-align:center;padding:20px;color:var(--text3);font-size:13px">まだ取引がありません。上のボタンから追加してください。</div></div>
+</div>
+ 
+<!-- COMMUNITY — removed for launch -->
+<div class="page" id="page-community">
+  <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh;gap:16px;text-align:center;padding:20px">
+    <div style="font-size:48px">👥</div>
+    <div style="font-size:18px;font-weight:700;color:var(--text)">Community</div>
+    <div style="font-size:13px;color:var(--text3);line-height:1.7">このセクションは近日公開予定です。<br>Coming soon — Myanmar workers in Japan connecting, sharing tips, finding jobs and homes together.<br><span style="font-family:'Noto Sans Myanmar',sans-serif">မကြာမီ ဖွင့်လှစ်မည်</span></div>
+    <div style="background:rgba(0,212,170,0.1);border:1px solid rgba(0,212,170,0.2);border-radius:12px;padding:12px 20px;font-size:12px;color:var(--accent)">🔔 Launch notification coming soon</div>
+  </div>
+</div>
+ 
+</div><!-- /scroll -->
+ 
+<!-- NAV -->
+<div class="nav">
+  <div class="nav-item active" onclick="goPage('home')" id="nav-home"><div class="nav-icon">🏠</div><div class="nav-label" id="nl1">Home</div></div>
+  <div class="nav-item" onclick="goPage('compare')" id="nav-compare"><div class="nav-icon">💱</div><div class="nav-label" id="nl2">Compare</div></div>
+  <div class="nav-item" onclick="goPage('guide')" id="nav-guide"><div class="nav-icon">📖</div><div class="nav-label" id="nl3">Guide</div></div>
+  <div class="nav-item" onclick="goPage('budget')" id="nav-budget"><div class="nav-icon">💰</div><div class="nav-label" id="nl4">Budget</div></div>
+  <div class="nav-item" onclick="goPage('community')" id="nav-community"><div class="nav-icon">👥</div><div class="nav-label" id="nl5">Community</div></div>
+</div>
+</div><!-- /app -->
+ 
+<!-- RATE MODAL -->
+<div class="modal-overlay" id="rate-modal" onclick="if(event.target===this)closeModal('rate-modal')">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">📝 レートを手動更新</div>
+    <div class="modal-sub">各社の今日のレート (JPY→MMK)</div>
+    <div class="rate-input-row"><div class="ri-logo" style="background:#0060A8">SBI</div><div class="ri-name">SBI Remit</div><input class="ri-input" id="mi1" type="number" step="0.1" value="32.4"></div>
+    <div class="rate-input-row"><div class="ri-logo" style="background:#E85D04">KYO</div><div class="ri-name">KYODAI</div><input class="ri-input" id="mi2" type="number" step="0.1" value="31.8"></div>
+    <div class="rate-input-row"><div class="ri-logo" style="background:#37517E">WU</div><div class="ri-name">Western Union</div><input class="ri-input" id="mi3" type="number" step="0.1" value="29.8"></div>
+    <button class="save-btn" id="rate-save-btn" onclick="saveRates()">レートを保存する</button>
+    <button class="cancel-btn" onclick="closeModal('rate-modal')">キャンセル</button>
+  </div>
+</div>
+ 
+<!-- BUDGET EDIT MODAL -->
+<div class="modal-overlay" id="budget-modal" onclick="if(event.target===this)closeModal('budget-modal')">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">💰 予算を設定する</div>
+    <div class="modal-sub">今月の予算上限を入力してください</div>
+    <input class="modal-input" type="number" id="budgetInputVal" placeholder="150000">
+    <button class="save-btn" onclick="saveBudget()">予算を保存する</button>
+    <button class="cancel-btn" onclick="closeModal('budget-modal')">キャンセル</button>
+  </div>
+</div>
+ 
+<!-- ADD TRANSACTION MODAL -->
+<div class="modal-overlay" id="tx-modal" onclick="if(event.target===this)closeModal('tx-modal')">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">＋ 取引を追加する</div>
+    <div class="modal-sub">支出または収入を記録します</div>
+    <input class="modal-input" type="text" id="txName" placeholder="内容 (例: 家賃、送金、給与)">
+    <div class="modal-row">
+      <select class="modal-select" id="txType">
+        <option value="out">支出 (出金)</option>
+        <option value="in">収入 (入金)</option>
+      </select>
+      <select class="modal-select" id="txCat">
+        <option value="🏠">🏠 家賃</option>
+        <option value="📤">📤 送金</option>
+        <option value="🍜">🍜 食費</option>
+        <option value="🚃">🚃 交通費</option>
+        <option value="💴">💴 給与</option>
+        <option value="🛒">🛒 買い物</option>
+        <option value="💊">💊 医療</option>
+        <option value="📱">📱 通信費</option>
+        <option value="🎉">🎉 その他</option>
+      </select>
+    </div>
+    <input class="modal-input" type="number" id="txAmount" placeholder="金額 (例: 50000)">
+    <button class="save-btn" onclick="addTransaction()">追加する</button>
+    <button class="cancel-btn" onclick="closeModal('tx-modal')">キャンセル</button>
+  </div>
+</div>
+ 
+<!-- CAT EDIT MODAL -->
+<div class="modal-overlay" id="cat-modal" onclick="if(event.target===this)closeModal('cat-modal')">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title">カテゴリ予算を編集</div>
+    <div class="modal-sub">各カテゴリの予算上限を設定</div>
+    <div id="catEditList"></div>
+    <button class="save-btn" onclick="saveCatBudgets()">保存する</button>
+    <button class="cancel-btn" onclick="closeModal('cat-modal')">キャンセル</button>
+  </div>
+</div>
+ 
 <script>
-// ─── LANGUAGE STRINGS ───────────────────────────────
-const T={
-  jp:{
-    greeting:'こんにちは 👋', monthly:'今月の送金合計', live:'ライブ',
-    ratesec:'ライブレート (JPY→MMK)', seebtn:'比較する →',
-    updatelbl:'📝 レートを手動更新', updatebtn:'更新する →',
-    alert_title:'レートアラート！', alert_body:'今日のMMKレートは先週より 2.3% 上昇。今が送り時かもしれません。',
-    q1:'送金比較', q2:'生活ガイド', q3:'予算管理', q4:'コミュニティ',
-    rf1:'手数料 ¥800 · 1日', rf2:'手数料 ¥700 · 翌日', rf3:'手数料 ¥450 · 2日', rf4:'手数料 ¥1,500 · 即時',
-    rb1:'最安値', rb2:'普通', rb3:'おすすめ', rb4:'高め',
-    clbl:'送金額 (JPY)', csub:'を送る場合の受取額 (MMK)',
-    csavelbl:'SBI Remitを使うと銀行より節約', csec:'受取金額 比較', cbadge:'おすすめ',
-    cm1a:'1〜2営業日', cm2a:'翌日', cm3a:'1〜2日', cm3b:'アプリ', cm4a:'即時', cm4b:'現金受取OK',
-    gcall:'すべて', gcvisa:'在留・ビザ', gcbank:'銀行', gclife:'生活', gcwork:'仕事', gchealth:'医療',
-    gi1t:'ゆうちょ銀行 口座開設', gi1s:'必要書類・手順を写真付きで解説', gi1tag:'銀行', gmin:'分',
-    gi2t:'在留カード 更新手続き', gi2s:'入管局での更新ガイド', gi2tag:'在留',
-    gi3t:'健康保険の使い方', gi3s:'病院での手続き・費用', gi3tag:'医療',
-    gi4t:'ミャンマー食材が買えるお店', gi4s:'東京・近郊のおすすめ', gi4tag:'生活',
-    gi5t:'給与明細の読み方', gi5s:'控除・手取りを正しく理解', gi5tag:'仕事',
-    gi6t:'一時帰国 手続きまとめ', gi6s:'帰国前・帰国後のチェックリスト', gi6tag:'在留',
-    gback:'ガイド一覧', gdtag:'銀行',
-    gdneed:'必要なもの', gdsteps:'手順',
-    gs1t:'近くのゆうちょ銀行へ行く', gs1d:'「口座開設をお願いします」と窓口で伝えましょう。',
-    gs2t:'申込書に記入する', gs2d:'名前はパスポートと同じローマ字で。住所は在留カードの住所をそのまま記入。',
-    gs3t:'書類を提出・審査', gs3d:'在留カードとパスポートを提出。約15〜30分待ちます。',
-    gs4t:'通帳・カード受け取り', gs4d:'通帳はその場でもらえます。キャッシュカードは郵送（1〜2週間後）。',
-    gdtip:'在留期間が3ヶ月以上あれば開設可能。「特定技能のビザがあります」と伝えるとスムーズです。',
-    blbl:'今月の支出合計', bsub:'予算 ¥150,000 のうち', bused:'使用済み 85%', bleft:'残り ¥22,600',
-    bcatsec:'カテゴリ別', bc1:'家賃', bc2:'送金', bc3:'食費', bc4:'交通費',
-    btxsec:'最近の取引', tx1n:'SBI Remit 送金', tx2n:'家賃 5月分', tx3n:'給与入金', tx4n:'業務スーパー',
-    ct1:'掲示板', ct2:'マップ', ct3:'求人',
-    cc1:'送金', cc2:'生活', cc3:'質問', cashare:'シェア', comyest:'昨日',
-    nearby:'近くのスポット', mapsoon:'近日公開',
-    pl1:'ミャンマー食材店', pl1t:'食材・雑貨', pl2:'モヒンガー食堂', pl2t:'ミャンマー料理',
-    pl3:'ゆうちょ銀行', pl3t:'銀行・ATM', pl4:'ミャンマー仏教寺院', pl4t:'寺院',
-    jobnew:'新着', job1loc:'埼玉県 · 製造業', job1desc:'食品製造ライン。月給 ¥200,000〜。寮あり。',
-    job2loc:'東京都 · 飲食業', job2desc:'ミャンマー料理レストラン。日本語不問。時給 ¥1,100〜。',
-    contact:'📞 問い合わせ',
-    nl1:'ホーム', nl2:'送金比較', nl3:'ガイド', nl4:'予算', nl5:'コミュニティ',
-    modal_title:'📝 レートを手動更新', modal_sub:'各社の今日のレートを入力してください（JPY→MMK）',
-    modal_save:'レートを保存する', modal_cancel:'キャンセル',
-    ratesrc:'SBI Remit',
-  },
-  en:{
-    greeting:'Hello 👋', monthly:'Total sent this month', live:'LIVE',
-    ratesec:'Live Rates (JPY→MMK)', seebtn:'Compare →',
-    updatelbl:'📝 Update rates manually', updatebtn:'Update →',
-    alert_title:'Rate Alert!', alert_body:'Today\'s MMK rate is 2.3% higher than last week. Good time to send!',
-    q1:'Compare', q2:'Life Guide', q3:'Budget', q4:'Community',
-    rf1:'Fee ¥800 · 1 day', rf2:'Fee ¥700 · Next day', rf3:'Fee ¥450 · 2 days', rf4:'Fee ¥1,500 · Instant',
-    rb1:'Best rate', rb2:'Average', rb3:'Recommended', rb4:'High fee',
-    clbl:'Amount to send (JPY)', csub:'MMK received for your amount',
-    csavelbl:'Save vs bank transfer with SBI Remit', csec:'Compare received amounts', cbadge:'Best',
-    cm1a:'1–2 business days', cm2a:'Next day', cm3a:'1–2 days', cm3b:'App', cm4a:'Instant', cm4b:'Cash pickup OK',
-    gcall:'All', gcvisa:'Visa', gcbank:'Banking', gclife:'Daily Life', gcwork:'Work', gchealth:'Health',
-    gi1t:'Japan Post Bank Account', gi1s:'Documents & step-by-step guide', gi1tag:'Bank', gmin:'min',
-    gi2t:'Residence Card Renewal', gi2s:'Guide for immigration office visit', gi2tag:'Visa',
-    gi3t:'How to Use Health Insurance', gi3s:'Hospital procedures & costs', gi3tag:'Health',
-    gi4t:'Myanmar Grocery Stores', gi4s:'Best spots in Tokyo area', gi4tag:'Life',
-    gi5t:'Reading Your Payslip', gi5s:'Understand deductions & take-home pay', gi5tag:'Work',
-    gi6t:'Temporary Return to Myanmar', gi6s:'Before & after checklist', gi6tag:'Visa',
-    gback:'Back to guides', gdtag:'Banking',
-    gdneed:'What you need', gdsteps:'Steps',
-    gs1t:'Visit your nearest Japan Post Bank', gs1d:'Tell the staff: "I\'d like to open an account." (口座開設をお願いします)',
-    gs2t:'Fill out the application form', gs2d:'Write your name in Roman letters as in passport. Copy address from residence card.',
-    gs3t:'Submit documents for review', gs3d:'Hand over residence card and passport. Wait 15–30 minutes.',
-    gs4t:'Receive your passbook & card', gs4d:'Passbook is given on the spot. Cash card is mailed (1–2 weeks).',
-    gdtip:'You can open an account if your residence period is 3+ months. Mentioning "特定技能 visa" helps the process.',
-    blbl:'Total spending this month', bsub:'of ¥150,000 budget', bused:'Used 85%', bleft:'¥22,600 remaining',
-    bcatsec:'By category', bc1:'Rent', bc2:'Remittance', bc3:'Food', bc4:'Transport',
-    btxsec:'Recent transactions', tx1n:'SBI Remit transfer', tx2n:'May rent', tx3n:'Salary received', tx4n:'Gyomu Super',
-    ct1:'Board', ct2:'Map', ct3:'Jobs',
-    cc1:'Remittance', cc2:'Life', cc3:'Question', cashare:'Share', comyest:'Yesterday',
-    nearby:'Nearby spots', mapsoon:'Coming soon',
-    pl1:'Myanmar Grocery Store', pl1t:'Food & goods', pl2:'Mohinga Restaurant', pl2t:'Myanmar cuisine',
-    pl3:'Japan Post Bank', pl3t:'Bank & ATM', pl4:'Myanmar Buddhist Temple', pl4t:'Temple',
-    jobnew:'New', job1loc:'Saitama · Manufacturing', job1desc:'Food production line. Salary ¥200,000+. Dormitory available.',
-    job2loc:'Tokyo · Food service', job2desc:'Myanmar restaurant. No Japanese required. ¥1,100+/hr.',
-    contact:'📞 Contact',
-    nl1:'Home', nl2:'Compare', nl3:'Guide', nl4:'Budget', nl5:'Community',
-    modal_title:'📝 Update Rates Manually', modal_sub:'Enter today\'s rates for each service (JPY→MMK)',
-    modal_save:'Save rates', modal_cancel:'Cancel',
-    ratesrc:'SBI Remit',
-  },
-  my:{
-    greeting:'မင်္ဂလာပါ 👋', monthly:'ဒီလ လွှဲပိုင်ငွေ စုစုပေါင်း', live:'တိုက်ရိုက်',
-    ratesec:'တိုက်ရိုက် နှုန်းများ (JPY→MMK)', seebtn:'နှိုင်းယှဉ်ကြည့် →',
-    updatelbl:'📝 နှုန်းများ ကိုယ်တိုင်ပြင်ဆင်ရန်', updatebtn:'ပြင်ဆင်မည် →',
-    alert_title:'နှုန်း သတိပေးချက်!', alert_body:'ယနေ့ MMK နှုန်းသည် ပြီးခဲ့သောအပတ်ထက် 2.3% မြင့်တက်လာသည်။',
-    q1:'နှိုင်းယှဉ်ကြည့်', q2:'နေထိုင်ရေး လမ်းညွှန်', q3:'ဘတ်ဂျက်', q4:'အသိုင်းအဝိုင်း',
-    rf1:'ကြေး ¥800 · ၁ ရက်', rf2:'ကြေး ¥700 · နောက်နေ့', rf3:'ကြေး ¥450 · ၂ ရက်', rf4:'ကြေး ¥1,500 · ချက်ချင်း',
-    rb1:'အကောင်းဆုံးနှုန်း', rb2:'ပုံမှန်', rb3:'အကြံပြု', rb4:'နှုန်းကြီး',
-    clbl:'လွှဲမည့်ပမာဏ (JPY)', csub:'သင်လွှဲသည့်ပမာဏအတွက် ရမည့် MMK',
-    csavelbl:'ဘဏ်ထက် SBI Remit သုံးလျှင် သက်သာသည်', csec:'ရရှိမည့်ပမာဏ နှိုင်းယှဉ်', cbadge:'အကောင်းဆုံး',
-    cm1a:'၁–၂ ရက်', cm2a:'နောက်နေ့', cm3a:'၁–၂ ရက်', cm3b:'App', cm4a:'ချက်ချင်း', cm4b:'ငွေသားထုတ်ရ',
-    gcall:'အားလုံး', gcvisa:'နေထိုင်ခွင့်', gcbank:'ဘဏ်', gclife:'နေ့စဉ်ဘဝ', gcwork:'အလုပ်', gchealth:'ကျန်းမာရေး',
-    gi1t:'ゆうちょ ဘဏ်ကောင့်ဖွင့်နည်း', gi1s:'လိုအပ်သောစာရွက်များနှင့် အဆင့်ဆင့်', gi1tag:'ဘဏ်', gmin:'မိနစ်',
-    gi2t:'နေထိုင်ခွင့်ကတ် သက်တမ်းတိုး', gi2s:' immigration ရုံးသွားရောက်ရမည့် လမ်းညွှန်', gi2tag:'နေထိုင်ခွင့်',
-    gi3t:'ကျန်းမာရေးအာမခံ သုံးနည်း', gi3s:'ဆေးရုံ ကုသမှုနှင့် ကုန်ကျစရိတ်', gi3tag:'ကျန်းမာရေး',
-    gi4t:'မြန်မာ ကုန်ပစ္စည်းဆိုင်များ', gi4s:'တိုကျိုနှင့် ပတ်ဝန်းကျင်', gi4tag:'နေ့စဉ်ဘဝ',
-    gi5t:'လစာဆလစ် ဖတ်နည်း', gi5s:'နုတ်ယူငွေနှင့် လက်ငင်းလစာ နားလည်ရန်', gi5tag:'အလုပ်',
-    gi6t:'မြန်မာပြည် ယာယီပြန်ခြင်း', gi6s:'ခရီးမထွက်မီနှင့် ပြန်ရောက်ပြီးနောက် မှတ်ချက်', gi6tag:'နေထိုင်ခွင့်',
-    gback:'လမ်းညွှန်စာရင်းသို့ ပြန်', gdtag:'ဘဏ်',
-    gdneed:'လိုအပ်သောစာရွက်များ', gdsteps:'အဆင့်များ',
-    gs1t:'နီးစပ်သော ゆうちょ ဘဏ်သို့ သွားပါ', gs1d:'"口座開設をお願いします" ဟု ဝန်ထမ်းကို ပြောပါ',
-    gs2t:'လျှောက်လွှာ ဖြည့်ပါ', gs2d:'နာမည်ကို passport နှင့်အညီ ရောမန်လုံးဖြင့် ရေးပါ',
-    gs3t:'စာရွက်များ တင်သွင်းပါ', gs3d:'နေထိုင်ခွင့်ကတ်နှင့် passport တင်ပါ။ မိနစ် 15–30 စောင့်ပါ',
-    gs4t:'စာအုပ်နှင့် ကတ် ထုတ်ယူပါ', gs4d:'စာအုပ်ကို ထိုနေ့ချင်းရသည်။ ငွေကတ်ကို စာဖြင့် ပို့ပေးသည် (1–2 ပတ်)',
-    gdtip:'နေထိုင်ခွင့် ၃ လကျော်ရှိလျှင် ဖွင့်နိုင်သည်။ "特定技能 ဗီဇာရှိသည်" ဟုပြောလျှင် ပိုမြန်သည်',
-    blbl:'ဒီလ ကုန်ကျစရိတ် စုစုပေါင်း', bsub:'¥150,000 ဘတ်ဂျက်မှ', bused:'85% သုံးပြီး', bleft:'¥22,600 ကျန်',
-    bcatsec:'အမျိုးအစားအလိုက်', bc1:'အိမ်ငှားခ', bc2:'ငွေလွှဲ', bc3:'အစားအစာ', bc4:'သွားလာရေး',
-    btxsec:'လက်တလောကြွေးချေမှုများ', tx1n:'SBI Remit ငွေလွှဲ', tx2n:'မေလ အိမ်ငှားခ', tx3n:'လစာဝင်', tx4n:'ဈေးဝယ်',
-    ct1:'ဆွေးနွေးဘုတ်', ct2:'မြေပုံ', ct3:'အလုပ်ခေါ်',
-    cc1:'ငွေလွှဲ', cc2:'ဘဝ', cc3:'မေးခွန်း', cashare:'မျှဝေ', comyest:'မနေ့က',
-    nearby:'နီးစပ်သောနေရာများ', mapsoon:'မကြာမီ ထည့်သွင်းမည်',
-    pl1:'မြန်မာ ကုန်ပစ္စည်းဆိုင်', pl1t:'အစားအသောက်နှင့် ပစ္စည်း', pl2:'မုန့်ဟင်းခါးဆိုင်', pl2t:'မြန်မာ အစားအစာ',
-    pl3:'ゆうちょ ဘဏ်', pl3t:'ဘဏ်နှင့် ATM', pl4:'မြန်မာ ဘုန်းကြီးကျောင်း', pl4t:'ဘုန်းကြီးကျောင်း',
-    jobnew:'အသစ်', job1loc:'ဆိုက်တာမ · ထုတ်လုပ်ရေး', job1desc:'အစားအစာ ထုတ်လုပ်ခြင်း။ လစာ ¥200,000+',
-    job2loc:'တိုကျို · စားသောက်ဆိုင်', job2desc:'မြန်မာ အစားအစာဆိုင်။ ဂျပန်ဘာသာ မလိုပါ။ တစ်နာရီ ¥1,100+',
-    contact:'📞 ဆက်သွယ်ရန်',
-    nl1:'ပင်မ', nl2:'နှိုင်းယှဉ်', nl3:'လမ်းညွှန်', nl4:'ဘတ်ဂျက်', nl5:'အသိုင်းအဝိုင်း',
-    modal_title:'📝 နှုန်းများ ကိုယ်တိုင်ထည့်သွင်းပါ', modal_sub:'ဝန်ဆောင်မှုတစ်ခုချင်းစီ၏ ယနေ့နှုန်း (JPY→MMK)',
-    modal_save:'နှုန်းများ သိမ်းဆည်းရန်', modal_cancel:'ဖျက်သိမ်းရန်',
-    ratesrc:'SBI Remit',
-  }
+// ─── DATA (localStorage) ─────────────────────────────
+const STORAGE={
+  get:(k,def)=>{try{const v=localStorage.getItem(k);return v!==null?JSON.parse(v):def;}catch(e){return def;}},
+  set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 };
-
-let lang='jp';
-let rates={sbi:28.4,kyodai:27.9,wise:27.6,wu:26.2};
-const fees={sbi:800,kyodai:700,wise:450,wu:1500};
-
-function setLang(l){
-  lang=l;
-  document.querySelectorAll('.lang-pill').forEach(p=>p.classList.remove('active'));
-  event.target.classList.add('active');
-  applyLang();
-}
-
-function t(k){return T[lang][k]||T['jp'][k]||'';}
-
-function applyLang(){
-  const s=T[lang];
-  // header & ticker
-  document.getElementById('tl').textContent=s.live;
-  // hero
-  document.getElementById('h-greeting').textContent=s.greeting;
-  document.getElementById('h-sub').textContent=s.monthly;
-  document.getElementById('h-ratesrc').textContent=s.ratesrc;
-  document.getElementById('h-ratesec').textContent=s.ratesec;
-  document.getElementById('h-seebtn').textContent=s.seebtn;
-  document.getElementById('h-updatelbl').textContent=s.updatelbl;
-  document.getElementById('h-updatebtn').textContent=s.updatebtn;
-  document.getElementById('alert-title').textContent=s.alert_title;
-  document.getElementById('alert-body').textContent=s.alert_body;
-  // quick
-  document.getElementById('q1').textContent=s.q1;
-  document.getElementById('q2').textContent=s.q2;
-  document.getElementById('q3').textContent=s.q3;
-  document.getElementById('q4').textContent=s.q4;
-  // rates
-  document.getElementById('rf1').textContent=s.rf1;
-  document.getElementById('rf2').textContent=s.rf2;
-  document.getElementById('rf3').textContent=s.rf3;
-  document.getElementById('rf4').textContent=s.rf4;
-  document.getElementById('rb1').textContent=s.rb1;
-  document.getElementById('rb2').textContent=s.rb2;
-  document.getElementById('rb3').textContent=s.rb3;
-  document.getElementById('rb4').textContent=s.rb4;
-  // compare
-  document.getElementById('c-lbl').textContent=s.clbl;
-  document.getElementById('c-savelbl').textContent=s.csavelbl;
-  document.getElementById('c-sec').textContent=s.csec;
-  document.getElementById('c-badge').textContent=s.cbadge;
-  document.getElementById('cm1a').textContent=s.cm1a;
-  document.getElementById('cm2a').textContent=s.cm2a;
-  document.getElementById('cm3a').textContent=s.cm3a;
-  document.getElementById('cm3b').textContent=s.cm3b;
-  document.getElementById('cm4a').textContent=s.cm4a;
-  document.getElementById('cm4b').textContent=s.cm4b;
-  // guide cats
-  document.getElementById('gc-all').textContent=s.gcall;
-  document.getElementById('gc-visa').textContent=s.gcvisa;
-  document.getElementById('gc-bank').textContent=s.gcbank;
-  document.getElementById('gc-life').textContent=s.gclife;
-  document.getElementById('gc-work').textContent=s.gcwork;
-  document.getElementById('gc-health').textContent=s.gchealth;
-  // guide items
-  document.getElementById('gi1-t').textContent=s.gi1t;
-  document.getElementById('gi1-s').textContent=s.gi1s;
-  document.getElementById('gi1-tag').textContent=s.gi1tag;
-  document.getElementById('gi2-t').textContent=s.gi2t;
-  document.getElementById('gi2-s').textContent=s.gi2s;
-  document.getElementById('gi2-tag').textContent=s.gi2tag;
-  document.getElementById('gi3-t').textContent=s.gi3t;
-  document.getElementById('gi3-s').textContent=s.gi3s;
-  document.getElementById('gi3-tag').textContent=s.gi3tag;
-  document.getElementById('gi4-t').textContent=s.gi4t;
-  document.getElementById('gi4-s').textContent=s.gi4s;
-  document.getElementById('gi4-tag').textContent=s.gi4tag;
-  document.getElementById('gi5-t').textContent=s.gi5t;
-  document.getElementById('gi5-s').textContent=s.gi5s;
-  document.getElementById('gi5-tag').textContent=s.gi5tag;
-  document.getElementById('gi6-t').textContent=s.gi6t;
-  document.getElementById('gi6-s').textContent=s.gi6s;
-  document.getElementById('gi6-tag').textContent=s.gi6tag;
-  ['gi1-min','gi2-min','gi3-min','gi4-min','gi5-min','gi6-min'].forEach(id=>{document.getElementById(id).textContent=s.gmin});
-  // guide detail
-  document.getElementById('gback-lbl').textContent=s.gback;
-  document.getElementById('gback-lbl2').textContent=s.gback;
-  document.getElementById('gd-tag').textContent=s.gdtag;
-  document.getElementById('gd-need').textContent=s.gdneed;
-  document.getElementById('gd-steps').textContent=s.gdsteps;
-  document.getElementById('gs1t').textContent=s.gs1t;
-  document.getElementById('gs1d').textContent=s.gs1d;
-  document.getElementById('gs2t').textContent=s.gs2t;
-  document.getElementById('gs2d').textContent=s.gs2d;
-  document.getElementById('gs3t').textContent=s.gs3t;
-  document.getElementById('gs3d').textContent=s.gs3d;
-  document.getElementById('gs4t').textContent=s.gs4t;
-  document.getElementById('gs4d').textContent=s.gs4d;
-  document.getElementById('gd-tip').textContent=s.gdtip;
-  // budget
-  document.getElementById('b-lbl').textContent=s.blbl;
-  document.getElementById('b-sub').textContent=s.bsub;
-  document.getElementById('b-used').textContent=s.bused;
-  document.getElementById('b-left').textContent=s.bleft;
-  document.getElementById('b-catsec').textContent=s.bcatsec;
-  document.getElementById('bc1').textContent=s.bc1;
-  document.getElementById('bc2').textContent=s.bc2;
-  document.getElementById('bc3').textContent=s.bc3;
-  document.getElementById('bc4').textContent=s.bc4;
-  document.getElementById('b-txsec').textContent=s.btxsec;
-  document.getElementById('tx1n').textContent=s.tx1n;
-  document.getElementById('tx2n').textContent=s.tx2n;
-  document.getElementById('tx3n').textContent=s.tx3n;
-  document.getElementById('tx4n').textContent=s.tx4n;
-  // community
-  document.getElementById('ct1').textContent=s.ct1;
-  document.getElementById('ct2').textContent=s.ct2;
-  document.getElementById('ct3').textContent=s.ct3;
-  document.getElementById('cc1').textContent=s.cc1;
-  document.getElementById('cc2').textContent=s.cc2;
-  document.getElementById('cc3').textContent=s.cc3;
-  document.getElementById('ca-share').textContent=s.cashare;
-  document.getElementById('ca-share2').textContent=s.cashare;
-  document.getElementById('ca-share3').textContent=s.cashare;
-  document.getElementById('comm-yesterday').textContent=s.comyest;
-  document.getElementById('comm-nearby').textContent=s.nearby;
-  document.getElementById('map-soon').textContent=s.mapsoon;
-  document.getElementById('pl1').textContent=s.pl1;
-  document.getElementById('pl1t').textContent=s.pl1t;
-  document.getElementById('pl2').textContent=s.pl2;
-  document.getElementById('pl2t').textContent=s.pl2t;
-  document.getElementById('pl3').textContent=s.pl3;
-  document.getElementById('pl3t').textContent=s.pl3t;
-  document.getElementById('pl4').textContent=s.pl4;
-  document.getElementById('pl4t').textContent=s.pl4t;
-  document.getElementById('job-new').textContent=s.jobnew;
-  document.getElementById('job1-loc').textContent=s.job1loc;
-  document.getElementById('job1-desc').textContent=s.job1desc;
-  document.getElementById('job2-loc').textContent=s.job2loc;
-  document.getElementById('job2-desc').textContent=s.job2desc;
-  document.getElementById('ca-contact').textContent=s.contact;
-  document.getElementById('ca-contact2').textContent=s.contact;
-  // nav
-  document.getElementById('nl1').textContent=s.nl1;
-  document.getElementById('nl2').textContent=s.nl2;
-  document.getElementById('nl3').textContent=s.nl3;
-  document.getElementById('nl4').textContent=s.nl4;
-  document.getElementById('nl5').textContent=s.nl5;
-  // modal
-  document.getElementById('modal-title').textContent=s.modal_title;
-  document.getElementById('modal-sub').textContent=s.modal_sub;
-  document.getElementById('modal-save').textContent=s.modal_save;
-  document.getElementById('modal-cancel').textContent=s.modal_cancel;
-  // re-calc
+ 
+let userName=STORAGE.get('userName','');
+let budget=STORAGE.get('budget',150000);
+let transactions=STORAGE.get('transactions',[]);
+let catBudgets=STORAGE.get('catBudgets',{
+  '🏠家賃':50000,'📤送金':60000,'🍜食費':20000,'🚃交通費':10000
+});
+let rates=STORAGE.get('rates',{sbi:32.4,kyodai:31.8,wu:29.8});
+const fees={sbi:800,kyodai:700,wu:1500};
+ 
+// ─── INIT UI ─────────────────────────────────────────
+function initUI(){
+  // Name
+  document.getElementById('userName').value=userName;
+  updateGreeting();
+  // Budget
+  renderBudget();
+  // Rates
+  applyRatesToUI();
   calcRates();
+  fetchLiveRate();
 }
-
+ 
+// ─── NAME ─────────────────────────────────────────────
+function saveName(){
+  userName=document.getElementById('userName').value;
+  STORAGE.set('userName',userName);
+  updateGreeting();
+}
+function updateGreeting(){
+  const greetings={jp:'こんにちは',en:'Hello',my:'မင်္ဂလာပါ'};
+  const g=greetings[lang]||'こんにちは';
+  document.getElementById('h-greeting').textContent=g+(userName?' '+userName:'')+' 👋';
+}
+ 
+// ─── BUDGET ──────────────────────────────────────────
+function saveBudget(){
+  const v=parseFloat(document.getElementById('budgetInputVal').value);
+  if(v&&v>0){budget=v;STORAGE.set('budget',budget);}
+  closeModal('budget-modal');
+  renderBudget();
+}
+ 
+function addTransaction(){
+  const name=document.getElementById('txName').value.trim();
+  const type=document.getElementById('txType').value;
+  const cat=document.getElementById('txCat').value;
+  const amount=parseFloat(document.getElementById('txAmount').value);
+  if(!name||!amount||amount<=0){alert('内容と金額を入力してください');return;}
+  const tx={id:Date.now(),name,type,cat,amount,date:new Date().toLocaleDateString('ja-JP',{month:'numeric',day:'numeric'})};
+  transactions.unshift(tx);
+  STORAGE.set('transactions',transactions);
+  closeModal('tx-modal');
+  document.getElementById('txName').value='';
+  document.getElementById('txAmount').value='';
+  renderBudget();
+}
+ 
+function renderBudget(){
+  // Total spent
+  const spent=transactions.filter(t=>t.type==='out').reduce((s,t)=>s+t.amount,0);
+  const totalSent=transactions.filter(t=>t.cat==='📤').reduce((s,t)=>s+t.amount,0);
+  document.getElementById('bdgSpent').textContent=spent.toLocaleString();
+  document.getElementById('bdgBudget').textContent=budget.toLocaleString();
+  document.getElementById('heroTotalSent').textContent=totalSent.toLocaleString();
+  const pct=Math.min(Math.round(spent/budget*100),100);
+  document.getElementById('b-used').textContent='使用済み '+pct+'%';
+  document.getElementById('b-left').textContent='残り ¥'+(budget-spent).toLocaleString();
+  document.getElementById('bdgBarFill').style.width=pct+'%';
+  document.getElementById('bdgBarFill').style.background=pct>90?'var(--red)':pct>70?'var(--gold)':'linear-gradient(90deg,var(--accent),var(--accent2))';
+  // Alert rate
+  document.getElementById('alertRate').textContent=rates.sbi.toFixed(2);
+  // Cat grid
+  const cats=Object.entries(catBudgets);
+  const grid=document.getElementById('bcatGrid');
+  grid.innerHTML=cats.map(([k,bgt])=>{
+    const spent_cat=transactions.filter(t=>t.type==='out'&&t.cat===k.slice(0,2)).reduce((s,t)=>s+t.amount,0);
+    const pct_cat=Math.min(Math.round(spent_cat/bgt*100),100)||0;
+    const col=pct_cat>90?'var(--red)':pct_cat>70?'var(--gold)':'var(--accent)';
+    return `<div class="bcat" onclick="openModal('cat-modal')"><div class="bcat-icon">${k.slice(0,2)}</div><div class="bcat-name">${k.slice(2)}</div><div class="bcat-amt">¥${spent_cat.toLocaleString()}</div><div style="font-size:9px;color:var(--text3);margin-top:2px">予算 ¥${bgt.toLocaleString()}</div><div class="bcat-bar"><div class="bcat-fill" style="width:${pct_cat}%;background:${col}"></div></div></div>`;
+  }).join('');
+  // Tx list
+  const list=document.getElementById('txList');
+  if(transactions.length===0){list.innerHTML='<div style="text-align:center;padding:20px;color:var(--text3);font-size:13px">まだ取引がありません。</div>';return;}
+  list.innerHTML=transactions.slice(0,20).map(tx=>`
+    <div class="tx-item">
+      <div class="tx-icon" style="background:${tx.type==='in'?'rgba(0,212,170,0.12)':'rgba(255,107,107,0.1)'}">${tx.cat}</div>
+      <div><div class="tx-name">${tx.name}</div><div class="tx-date">${tx.date}</div></div>
+      <div class="tx-amt ${tx.type==='in'?'tx-in':'tx-out'}">${tx.type==='in'?'+':'-'}¥${tx.amount.toLocaleString()}</div>
+    </div>`).join('');
+}
+ 
+function saveCatBudgets(){
+  document.querySelectorAll('.cat-edit-input').forEach(inp=>{
+    const k=inp.dataset.key;const v=parseFloat(inp.value);
+    if(k&&v>0)catBudgets[k]=v;
+  });
+  STORAGE.set('catBudgets',catBudgets);
+  closeModal('cat-modal');
+  renderBudget();
+}
+ 
+function buildCatEditList(){
+  const list=document.getElementById('catEditList');
+  list.innerHTML=Object.entries(catBudgets).map(([k,v])=>`
+    <div class="rate-input-row">
+      <div style="font-size:20px;width:36px;text-align:center;flex-shrink:0">${k.slice(0,2)}</div>
+      <div class="ri-name">${k.slice(2)}</div>
+      <input class="ri-input cat-edit-input" type="number" data-key="${k}" value="${v}">
+    </div>`).join('');
+}
+ 
 // ─── RATES ───────────────────────────────────────────
 function calcRates(){
   const amt=parseFloat(document.getElementById('amtInput').value)||50000;
-  document.getElementById('c-sub').textContent='¥'+amt.toLocaleString()+' → '+t('csub');
+  document.getElementById('c-sub').textContent='¥'+amt.toLocaleString()+' の受取額 (MMK)';
   const sbi=Math.round((amt-fees.sbi)*rates.sbi);
   const ky=Math.round((amt-fees.kyodai)*rates.kyodai);
-  const wi=Math.round((amt-fees.wise)*rates.wise);
   const wu=Math.round((amt-fees.wu)*rates.wu);
-  const bank=Math.round((amt-2000)*25.1);
+  const bank=Math.round((amt-2000)*22.0);
   document.getElementById('cr1').textContent=sbi.toLocaleString();
   document.getElementById('cr2').textContent=ky.toLocaleString();
-  document.getElementById('cr3').textContent=wi.toLocaleString();
-  document.getElementById('cr4').textContent=wu.toLocaleString();
+  document.getElementById('cr3').textContent=wu.toLocaleString();
   const saved=sbi-bank;
   document.getElementById('c-saveamt').textContent='+'+(saved>0?saved.toLocaleString():0)+' MMK';
 }
-
-async function fetchLiveRate(){
-  try{
-    const r=await fetch('https://api.exchangerate-api.com/v4/latest/JPY');
-    const d=await r.json();
-    const jpyUsd=d.rates.USD;
-    const base=jpyUsd*2100;
-    rates.sbi=parseFloat((base*1.01).toFixed(2));
-    rates.kyodai=parseFloat((base*0.99).toFixed(2));
-    rates.wise=parseFloat((base*0.98).toFixed(2));
-    rates.wu=parseFloat((base*0.93).toFixed(2));
-    const disp=rates.sbi.toFixed(2);
-    document.getElementById('h-rate').textContent='1 JPY = '+disp+' MMK';
-    document.getElementById('d-r1').textContent=rates.sbi.toFixed(2);
-    document.getElementById('d-r2').textContent=rates.kyodai.toFixed(2);
-    document.getElementById('d-r3').textContent=rates.wise.toFixed(2);
-    document.getElementById('d-r4').textContent=rates.wu.toFixed(2);
-    document.getElementById('tk1').textContent=rates.sbi.toFixed(2);
-    document.getElementById('tk2').textContent=rates.kyodai.toFixed(2);
-    document.getElementById('tk3').textContent=rates.wise.toFixed(2);
-    document.getElementById('tk4').textContent=rates.wu.toFixed(2);
-    document.getElementById('mi1').value=rates.sbi.toFixed(2);
-    document.getElementById('mi2').value=rates.kyodai.toFixed(2);
-    document.getElementById('mi3').value=rates.wise.toFixed(2);
-    document.getElementById('mi4').value=rates.wu.toFixed(2);
-    calcRates();
-  }catch(e){
-    document.getElementById('h-rate').textContent='1 JPY ≈ 28.40 MMK';
-  }
+ 
+function applyRatesToUI(){
+  document.getElementById('h-rate').textContent='1 JPY = '+rates.sbi.toFixed(2)+' MMK';
+  document.getElementById('d-r1').textContent=rates.sbi.toFixed(2);
+  document.getElementById('d-r2').textContent=rates.kyodai.toFixed(2);
+  document.getElementById('d-r4').textContent=rates.wu.toFixed(2);
+  document.getElementById('tk1').textContent=rates.sbi.toFixed(2);
+  document.getElementById('tk2').textContent=rates.kyodai.toFixed(2);
+  document.getElementById('tk3').textContent=rates.wu.toFixed(2);
+  document.getElementById('mi1').value=rates.sbi.toFixed(2);
+  document.getElementById('mi2').value=rates.kyodai.toFixed(2);
+  document.getElementById('mi3').value=rates.wu.toFixed(2);
+  document.getElementById('alertRate').textContent=rates.sbi.toFixed(2);
+  calcRates();
 }
-
-// ─── NAVIGATION ──────────────────────────────────────
+ 
+function saveRates(){
+  rates.sbi=parseFloat(document.getElementById('mi1').value)||rates.sbi;
+  rates.kyodai=parseFloat(document.getElementById('mi2').value)||rates.kyodai;
+  rates.wu=parseFloat(document.getElementById('mi3').value)||rates.wu;
+  STORAGE.set('rates',rates);
+  applyRatesToUI();
+  closeModal('rate-modal');
+  const btn=document.getElementById('rate-save-btn');
+  btn.textContent='✓ 保存しました';
+  setTimeout(()=>btn.textContent='レートを保存する',2000);
+}
+ 
+async function fetchLiveRate(){
+  const INFORMAL=4800;
+  try{
+    const r=await fetch('https://api.exchangerate-api.com/v4/latest/USD');
+    const d=await r.json();
+    const usdJpy=d.rates.JPY;
+    const base=INFORMAL/usdJpy;
+    const saved=STORAGE.get('rates',null);
+    if(!saved){
+      rates.sbi=parseFloat((base*1.005).toFixed(2));
+      rates.kyodai=parseFloat((base*0.995).toFixed(2));
+      rates.wu=parseFloat((base*0.935).toFixed(2));
+    }
+    applyRatesToUI();
+  }catch(e){applyRatesToUI();}
+}
+ 
+// ─── NAV ─────────────────────────────────────────────
+let lang='jp';
 function goPage(p){
   document.querySelectorAll('.gdetail').forEach(d=>d.classList.remove('open'));
   document.querySelectorAll('.page').forEach(pg=>{pg.classList.remove('active');pg.style.display='';});
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
-  const pg=document.getElementById('page-'+p);
-  if(pg)pg.classList.add('active');
-  const nv=document.getElementById('nav-'+p);
-  if(nv)nv.classList.add('active');
+  const pg=document.getElementById('page-'+p);if(pg)pg.classList.add('active');
+  const nv=document.getElementById('nav-'+p);if(nv)nv.classList.add('active');
   document.getElementById('mainScroll').scrollTop=0;
 }
-
 function openGuide(id){
   const det=document.getElementById('detail-'+id);
-  if(det){
-    document.getElementById('page-guide').style.display='none';
-    det.classList.add('open');
-    document.getElementById('mainScroll').scrollTop=0;
-  }
+  if(det){document.getElementById('page-guide').style.display='none';det.classList.add('open');document.getElementById('mainScroll').scrollTop=0;}
 }
 function closeGuide(){
   document.querySelectorAll('.gdetail').forEach(d=>d.classList.remove('open'));
   document.getElementById('page-guide').style.display='block';
   document.getElementById('mainScroll').scrollTop=0;
 }
-
 function filterG(el,cat){
   document.querySelectorAll('.cat-pill').forEach(p=>p.classList.remove('active'));
   el.classList.add('active');
-  document.querySelectorAll('.guide-item').forEach(item=>{
-    item.style.display=(cat==='all'||item.dataset.cat===cat)?'flex':'none';
+  document.querySelectorAll('.guide-item').forEach(item=>{item.style.display=(cat==='all'||item.dataset.cat===cat)?'flex':'none';});
+}
+function openModal(id){
+  if(id==='cat-modal')buildCatEditList();
+  if(id==='budget-modal')document.getElementById('budgetInputVal').value=budget;
+  document.getElementById(id).classList.add('open');
+}
+function closeModal(id){document.getElementById(id).classList.remove('open');}
+ 
+function setLang(l){
+  lang=l;
+  document.querySelectorAll('.lang-pill').forEach(p=>p.classList.remove('active'));
+  event.target.classList.add('active');
+  updateGreeting();
+  // ticker label
+  const tickerLabels={jp:'ライブ',en:'LIVE',my:'တိုက်ရိုက်'};
+  document.getElementById('tl').textContent=tickerLabels[l];
+  // Nav labels — Burmese keeps English always
+  const navLabels={
+    jp:['ホーム','送金比較','ガイド','予算','コミュニティ'],
+    en:['Home','Compare','Guide','Budget','Community'],
+    my:['Home','Compare','Guide','Budget','Community']
+  };
+  const labels=navLabels[l];
+  ['nl1','nl2','nl3','nl4','nl5'].forEach((id,i)=>{
+    document.getElementById(id).textContent=labels[i];
   });
 }
-
-function commTab(el,tab){
-  document.querySelectorAll('.ctab').forEach(t=>t.classList.remove('active'));
-  el.classList.add('active');
-  document.getElementById('comm-board').style.display=tab==='board'?'block':'none';
-  document.getElementById('comm-map').style.display=tab==='map'?'block':'none';
-  document.getElementById('comm-jobs').style.display=tab==='jobs'?'block':'none';
-}
-
-// ─── MODAL ───────────────────────────────────────────
-function openModal(){document.getElementById('modal').classList.add('open');}
-function closeModal(){document.getElementById('modal').classList.remove('open');}
-function saveRates(){
-  rates.sbi=parseFloat(document.getElementById('mi1').value)||rates.sbi;
-  rates.kyodai=parseFloat(document.getElementById('mi2').value)||rates.kyodai;
-  rates.wise=parseFloat(document.getElementById('mi3').value)||rates.wise;
-  rates.wu=parseFloat(document.getElementById('mi4').value)||rates.wu;
-  document.getElementById('d-r1').textContent=rates.sbi.toFixed(2);
-  document.getElementById('d-r2').textContent=rates.kyodai.toFixed(2);
-  document.getElementById('d-r3').textContent=rates.wise.toFixed(2);
-  document.getElementById('d-r4').textContent=rates.wu.toFixed(2);
-  document.getElementById('tk1').textContent=rates.sbi.toFixed(2);
-  document.getElementById('tk2').textContent=rates.kyodai.toFixed(2);
-  document.getElementById('tk3').textContent=rates.wise.toFixed(2);
-  document.getElementById('tk4').textContent=rates.wu.toFixed(2);
-  document.getElementById('h-rate').textContent='1 JPY = '+rates.sbi.toFixed(2)+' MMK';
-  calcRates();
-  closeModal();
-}
-
-// ─── CLOCK ───────────────────────────────────────────
-function tick(){const n=new Date();const h=n.getHours().toString().padStart(2,'0');const m=n.getMinutes().toString().padStart(2,'0');document.getElementById('clock')&&(document.getElementById('clock').textContent=h+':'+m);}
-
+ 
 // ─── INIT ─────────────────────────────────────────────
-fetchLiveRate();
-calcRates();
+initUI();
 </script>
 </body>
 </html>
